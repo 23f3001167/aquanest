@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const apiUrl = process.env.API_URL || 'http://localhost:4000';
-const publicApiUrl = process.env.PUBLIC_API_URL || 'https://administered-realtor-eligible-interviews.trycloudflare.com';
+const publicApiUrl = process.env.PUBLIC_API_URL || 'https://congressional-mixing-morrison-low.trycloudflare.com';
 const adminUrl = process.env.ADMIN_URL || 'https://aquanest-admin.vercel.app';
 
 const links = {

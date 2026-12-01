@@ -15,7 +15,7 @@
 `NEXT_PUBLIC_API_URL` is set on the Vercel project to:
 
 ```
-https://host-brothers-wage-namely.trycloudflare.com
+https://congressional-mixing-morrison-low.trycloudflare.com
 ```
 
 That is a temporary Cloudflare quick tunnel to the local API at
