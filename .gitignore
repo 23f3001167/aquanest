@@ -42,3 +42,7 @@ temp/
 # Local submission notes
 SUBMISSION-FORM-ANSWERS.md
 SUBMISSION-PACKET.json
+
+# Local runtime state for the keep-live watchdog
+scripts/.admin-live-url
+scripts/logs/

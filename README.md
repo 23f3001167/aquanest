@@ -90,6 +90,11 @@ Full results: `TEST-RESULTS.md`.
   Cloudflare bridge pointing at the local API on port 4000. The bridge stays up
   while this machine is on; for a permanent deployment, host `server/` on Render,
   Railway, Fly.io or a VPS and change that one Vercel environment variable.
+- Keep-live watchdog: a scheduled task runs `scripts/keep-admin-live.ps1` every
+  five minutes. It restarts the API or the Cloudflare bridge if either stops, and
+  if the bridge comes back on a new URL it updates the Vercel variable, redeploys
+  the admin panel and rewrites that URL in the docs, so the public links keep
+  working across restarts. Its log is `scripts/logs/watchdog.log`.
 - Mobile: Expo Go for recording; production APK via EAS (`eas build`).
 
 ## Daily automation

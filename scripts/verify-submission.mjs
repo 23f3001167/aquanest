@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const apiUrl = process.env.API_URL || 'http://localhost:4000';
-const publicApiUrl = process.env.PUBLIC_API_URL || 'https://congressional-mixing-morrison-low.trycloudflare.com';
+const publicApiUrl = process.env.PUBLIC_API_URL || 'https://stories-volvo-coordination-displayed.trycloudflare.com';
 const adminUrl = process.env.ADMIN_URL || 'https://aquanest-admin.vercel.app';
 
 const links = {
@@ -21,7 +21,7 @@ const links = {
   sourceZip: 'https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl',
   productImages: 'https://drive.google.com/file/d/1Z4G7iRHx1xEVJ2UJJvoHAzqpOb-YjtDH/view',
   imageSheets: 'https://drive.google.com/file/d/12-scA7B1vTetbybBvisS0Lczt1bAmYKv/view',
-  liveUpdate: 'https://drive.google.com/file/d/1FHs_pNi1AKt1fgdea6Ry_bp-agE9lLbQ/view',
+  liveUpdate: 'https://drive.google.com/file/d/1Qe1LOnFqtbq5oqMy7ohttPzxjDjBOVy3/view',
   instagramResult: 'https://drive.google.com/file/d/1L98NKwdrBauzFPGf1XC8Tswf1v5FJRAK/view',
   instagramPost: 'https://www.instagram.com/p/DgXKK7pIC-c/',
   sheetsLog: 'https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit',

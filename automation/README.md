@@ -40,7 +40,7 @@ India-time automation now publishes for real and appends a log row. Today's run:
 
 - Post: https://www.instagram.com/p/DgXKK7pIC-c/ (media ID `18002982804050786`)
 - Log: https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit (`Sheet1!A1:H2`)
-- Image URL: `https://congressional-mixing-morrison-low.trycloudflare.com/ig-assets/image-dispenser-ro.jpg`
+- Image URL: `https://stories-volvo-coordination-displayed.trycloudflare.com/ig-assets/image-dispenser-ro.jpg`
   (served by `GET /ig-assets/<filename>` in `server/src/index.js`)
 - Caption: built-in template for the already-published post. The earlier Gemini
   key returned 403 `CONSUMER_SUSPENDED`, so the artifacts do not claim an AI
