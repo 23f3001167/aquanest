@@ -46,7 +46,7 @@ const [email, setEmail] = useState("");
         </div>
 
         <div className="relative max-w-md">
-          <div className="text-[10px] uppercase tracking-[0.24em] text-copper">Since 2019 · Pune</div>
+          <div className="text-[10px] uppercase tracking-[0.24em] text-copperSoft/90">Since 2019 · Pune</div>
           <h1 className="font-serif text-[44px] leading-[1.06] mt-4">
             One console for every drop.
           </h1>
@@ -55,7 +55,7 @@ const [email, setEmail] = useState("");
             Everything the customer app writes shows up here in seconds.
           </p>
           <div className="mt-8 flex items-center gap-3 text-[11px] text-ivory/45">
-            <ShieldCheck size={14} className="text-copper" />
+            <ShieldCheck size={14} className="text-copperSoft/80" />
             Admin access only · role checked on every request
           </div>
         </div>

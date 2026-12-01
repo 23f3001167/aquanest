@@ -49,9 +49,9 @@ export function Sidebar() {
                   active ? "bg-white/[0.08] text-white" : "text-ivory/60 hover:text-white hover:bg-white/[0.04]"
                 }`}
               >
-                <Icon size={16} strokeWidth={active ? 2.2 : 1.8} className={active ? "text-copper" : ""} />
+                <Icon size={16} strokeWidth={active ? 2.2 : 1.8} className={active ? "text-copperSoft" : ""} />
                 {link.label}
-                {active ? <span className="ml-auto w-1.5 h-1.5 rounded-full bg-copper" /> : null}
+                {active ? <span className="ml-auto w-1.5 h-1.5 rounded-full bg-copperSoft" /> : null}
               </Link>
             );
           })}
@@ -63,7 +63,7 @@ export function Sidebar() {
             <div className="text-[12px] text-ivory/75 mt-1 leading-snug">
               The customer and dealer app talks to this same API.
             </div>
-            <div className="mt-2 flex items-center gap-1.5 text-[11px] text-copper">
+            <div className="mt-2 flex items-center gap-1.5 text-[11px] text-copperSoft">
               <ExternalLink size={11} /> aquanest.app
             </div>
           </div>
@@ -72,7 +72,7 @@ export function Sidebar() {
 
       <div className="px-4 py-4 border-t border-white/10">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-full bg-copper/20 text-copper flex items-center justify-center text-[11px] font-semibold">
+          <div className="w-8 h-8 rounded-full bg-copperSoft/15 text-copperSoft flex items-center justify-center text-[11px] font-semibold">
             {user?.name?.slice(0, 2).toUpperCase() || "AR"}
           </div>
           <div className="min-w-0 flex-1">
@@ -105,7 +105,7 @@ export function MobileNav() {
           key={l.href}
           href={l.href}
           className={`text-[12px] whitespace-nowrap self-center ${
-            pathname === l.href ? "text-copper" : "text-ivory/60"
+            pathname === l.href ? "text-copperSoft" : "text-ivory/60"
           }`}
         >
           {l.label}

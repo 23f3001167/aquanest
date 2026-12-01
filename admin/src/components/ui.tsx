@@ -62,7 +62,7 @@ export function Kpi({
     <div className={`rounded-2xl border border-line p-4 sm:p-5 rise ${tones}`}>
       <div className="flex items-center justify-between">
         <div className={`text-[9.5px] uppercase tracking-[0.16em] ${tone === "forest" ? "text-ivory/50" : "text-muted"}`}>{label}</div>
-        <div className={tone === "forest" ? "text-copper" : "text-copper/80"}>{icon}</div>
+        <div className={tone === "forest" ? "text-copperSoft" : "text-copper/80"}>{icon}</div>
       </div>
       <div className={`font-serif text-[28px] mt-2 leading-none ${tone === "forest" ? "text-ivory" : "text-ink"}`}>{value}</div>
       {hint ? <div className={`text-[10.5px] mt-2 ${tone === "forest" ? "text-ivory/45" : "text-muted"}`}>{hint}</div> : null}
