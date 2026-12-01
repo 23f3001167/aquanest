@@ -132,6 +132,7 @@ Everything below is shared as **Anyone with the link can view** (verified).
 | Live deployment update (`LIVE-UPDATE.md`) | https://drive.google.com/file/d/1FHs_pNi1AKt1fgdea6Ry_bp-agE9lLbQ/view |
 | Instagram live result (`IG-LIVE-RESULT.md`) | https://drive.google.com/file/d/1L98NKwdrBauzFPGf1XC8Tswf1v5FJRAK/view |
 | Instagram log sheet (`AquaNest IG log`) | https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit |
+| Android APK (`AquaNest-v1.0.0.apk`, 106 MB) | https://drive.google.com/file/d/14kD4j5aX7o6QUsCaKQLfnpI_iIAzQCmG/view |
 | Test results (`TEST-RESULTS.md`, inside folder) | https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl |
 
 The source archive excludes `node_modules`, `.next`, `dist`, `.git` and temporary
@@ -141,13 +142,13 @@ Drive's per-file size limit for direct upload.
 ## Status
 - Vercel live deploy: **DONE** — https://aquanest-admin.vercel.app (verified
   signed in with the seeded admin account and reading live API data).
-- Firebase project: pending (config + service account); migration guide included.
-- Android APK: pending (Android SDK or EAS); Expo web bundle and TS check pass.
+- Firebase project `aquanest-prod`: **DONE** — `google-services.json` in `mobile/`,
+  package `in.aquanest.store`; setup and migration guide included.
+- Android APK: **DONE** — EAS production build (APK), published in the Drive folder.
 - Instagram live post: **DONE** — https://www.instagram.com/p/DgXKK7pIC-c/
   (Creator account `44.unknown44`, media ID `18002982804050786`). Daily 9:00 AM
   India-time automation is active and the Sheets log is public.
-- Gemini AI creatives: connected, but the Google Cloud consumer is suspended
-  (403 `CONSUMER_SUSPENDED`); today's caption is the built-in template and today's
-  image is the matching product photo. The script and schedule switch to Gemini
-  automatically once that quota is restored.
+- AI captions: Gemini (`gemini-3.6-flash`) generates the daily caption with Groq as
+  fallback; verified with a live 200 response and a stored caption preview. The
+  published creative is the matching catalogue product photo.
 - Screen recording: to be done by the candidate (see `docs/submission-shot-list.md`).
