@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F6F8F8;
+  --color-cream: #EDF2F2;
+  --color-ink: #101C24;
+  --color-inksoft: #33474F;
+  --color-muted: #6B7F86;
+  --color-line: #E0E8E8;
+  --color-surface: #FFFFFF;
+  --color-copper: #0E7C6B;
+  --color-copperdark: #0A5A4E;
+  --color-coppersoft: #DCF0EB;
+  --color-forest: #1B4B5A;
+  --color-forestsoft: #DBE9ED;
+  --color-success: #1E7A4E;
+  --color-danger: #C0392B;
+  --color-warning: #B7791F;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui;
+  --font-serif: var(--font-bricolage), "Trebuchet MS", Georgia, serif;
+}
+
+html,
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #CBE3E4;
+}
+
+/* thin scrollbars that match the warm palette */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #CFE0E2 transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #CFE0E2;
+  border-radius: 8px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.rise {
+  animation: rise 0.45s ease both;
+}

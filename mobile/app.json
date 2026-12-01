@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "AquaNest",
+    "slug": "aquanest",
+    "scheme": "aquanest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F6F8F8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.aquanest.store",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "AquaNest uses your location to pin a delivery address on the map."
+      }
+    },
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "package": "in.aquanest.store",
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F8F8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "INTERNET",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-image",
+      "expo-font",
+      "expo-splash-screen",
+      [
+        "expo-notifications",
+        {
+          "color": "#0E7C6B"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "AquaNest uses your location to pin a delivery address on the map."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e56209f8-9be1-4c74-9190-8bafb6986997"
+      }
+    },
+    "owner": "tthanoj44"
+  }
+}
