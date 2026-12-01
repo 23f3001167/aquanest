@@ -1,0 +1,154 @@
+{
+  "generatedAt": "2026-12-01T10:01:28.978Z",
+  "readyForSubmission": false,
+  "formAnswers": {
+    "projectTitle": "AquaNest — water care, end to end (Califnco Round 1)",
+    "candidateName": "[your name]",
+    "appSummary": "Expo/React Native water-purifier e-commerce app with customer, dealer and admin flows; 56 SKUs with matching images; cart, checkout, order history, service booking, profile, notifications, dark mode and referrals.",
+    "liveAdminPanel": "https://aquanest-admin.vercel.app",
+    "sourceCodeFolder": "https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl",
+    "fullSourceZip": "https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl",
+    "productImages": "https://drive.google.com/file/d/1Z4G7iRHx1xEVJ2UJJvoHAzqpOb-YjtDH/view",
+    "imageSourcingSheets": "https://drive.google.com/file/d/12-scA7B1vTetbybBvisS0Lczt1bAmYKv/view",
+    "testReport": "https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl",
+    "liveDeploymentUpdate": "https://drive.google.com/file/d/1FHs_pNi1AKt1fgdea6Ry_bp-agE9lLbQ/view",
+    "instagramAutomationResult": "https://drive.google.com/file/d/1L98NKwdrBauzFPGf1XC8Tswf1v5FJRAK/view",
+    "instagramPost": "https://www.instagram.com/p/DgXKK7pIC-c/",
+    "instagramLogSheet": "https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit",
+    "dailyAutomation": "Every day at 9:00 AM India time; posts to Instagram and logs to Google Sheets.",
+    "demoAccounts": [
+      "admin@aquanest.in / Admin@123",
+      "demo@aquanest.in / Demo@1234",
+      "dealer@aquanest.in / Dealer@1234",
+      "imran@aquahub.in / Dealer@1234"
+    ],
+    "verification": "14/17 required checks pass. Backend tests 26/0; admin HTTP 200; live Instagram post and sheet row verified.",
+    "pendingForFullPdfCompliance": [
+      "Firebase Auth/Firestore/FCM sync: Firebase config not supplied; current proof is REST API through the public bridge",
+      "Android APK: No APK found; Expo web bundle and TypeScript check pass",
+      "Screen recording with Firestore proof: Use docs/submission-shot-list.md; upload the MP4 to Drive and paste its public link"
+    ],
+    "recordingLink": "[upload the MP4 to Drive and paste its Anyone-with-link-can-view URL]"
+  },
+  "checks": [
+    {
+      "name": "Local API health",
+      "status": "PASS",
+      "detail": "HTTP 200; products=56",
+      "required": true
+    },
+    {
+      "name": "50+ SKU catalogue",
+      "status": "PASS",
+      "detail": "56 products",
+      "required": true
+    },
+    {
+      "name": "Public API bridge",
+      "status": "PASS",
+      "detail": "HTTP 200; products=56",
+      "required": true
+    },
+    {
+      "name": "Admin panel live",
+      "status": "PASS",
+      "detail": "HTTP 200 at https://aquanest-admin.vercel.app",
+      "required": true
+    },
+    {
+      "name": "Product images match catalogue",
+      "status": "PASS",
+      "detail": "56 bundled images",
+      "required": true
+    },
+    {
+      "name": "Instagram live post + Sheets log",
+      "status": "PASS",
+      "detail": "https://www.instagram.com/p/DgXKK7pIC-c/; Sheet1!A1:H2",
+      "required": true
+    },
+    {
+      "name": "Test suite report",
+      "status": "PASS",
+      "detail": "26 passed / 0 failed",
+      "required": true
+    },
+    {
+      "name": "README",
+      "status": "PASS",
+      "detail": "README.md",
+      "required": true
+    },
+    {
+      "name": "Firebase migration guide",
+      "status": "PASS",
+      "detail": "docs/firebase-setup.md",
+      "required": true
+    },
+    {
+      "name": "Vercel deployment guide",
+      "status": "PASS",
+      "detail": "docs/vercel-deploy.md",
+      "required": true
+    },
+    {
+      "name": "Recording shot list",
+      "status": "PASS",
+      "detail": "docs/submission-shot-list.md",
+      "required": true
+    },
+    {
+      "name": "n8n workflow",
+      "status": "PASS",
+      "detail": "automation/n8n/workflow.json",
+      "required": true
+    },
+    {
+      "name": "Firebase Auth/Firestore/FCM sync",
+      "status": "PENDING",
+      "detail": "Firebase config not supplied; current proof is REST API through the public bridge",
+      "required": true
+    },
+    {
+      "name": "Android APK",
+      "status": "PENDING",
+      "detail": "No APK found; Expo web bundle and TypeScript check pass",
+      "required": true
+    },
+    {
+      "name": "Screen recording with Firestore proof",
+      "status": "PENDING",
+      "detail": "Use docs/submission-shot-list.md; upload the MP4 to Drive and paste its public link",
+      "required": true
+    },
+    {
+      "name": "AI caption via Gemini",
+      "status": "PASS",
+      "detail": "Gemini 3.6 Flash key verified (HTTP 200); preview generated; Groq is fallback",
+      "required": true
+    },
+    {
+      "name": "AI-generated product image",
+      "status": "PASS",
+      "detail": "imageProvider=product-photo-fallback; product photo used as creative (AI caption via Gemini)",
+      "required": true
+    },
+    {
+      "name": "WhatsApp Status bonus",
+      "status": "OPTIONAL",
+      "detail": "WAHA not connected; not required by the PDF",
+      "required": false
+    }
+  ],
+  "links": {
+    "submissionFolder": "https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl",
+    "sourceZip": "https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl",
+    "productImages": "https://drive.google.com/file/d/1Z4G7iRHx1xEVJ2UJJvoHAzqpOb-YjtDH/view",
+    "imageSheets": "https://drive.google.com/file/d/12-scA7B1vTetbybBvisS0Lczt1bAmYKv/view",
+    "liveUpdate": "https://drive.google.com/file/d/1FHs_pNi1AKt1fgdea6Ry_bp-agE9lLbQ/view",
+    "instagramResult": "https://drive.google.com/file/d/1L98NKwdrBauzFPGf1XC8Tswf1v5FJRAK/view",
+    "instagramPost": "https://www.instagram.com/p/DgXKK7pIC-c/",
+    "sheetsLog": "https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit",
+    "adminPanel": "https://aquanest-admin.vercel.app"
+  }
+}

@@ -4,8 +4,8 @@
 
 - Production URL: https://aquanest-admin.vercel.app
 - Vercel project: `thanojs-projects-31c5ab89/aquanest-admin`
-- Deployment ID: `dpl_JDystgKAXcEXg4UTHtXHsMWxKiCg`
-- Production build: PASS (Next.js 16, TypeScript clean, 8 routes prerendered)
+- Deployment ID: `dpl_4vSH74PSPQNe65J9nW3BhtVE7GvF`
+- Production build: PASS (Next.js 16, TypeScript clean, 10 static routes generated)
 - Verified: opened the public URL, signed in with `admin@aquanest.in`, and saw
   the seeded orders, dealers, service queue and revenue chart reading live data.
 - The link is public; no Vercel sign-in is needed to view it.
