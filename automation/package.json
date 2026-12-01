@@ -1,0 +1,8 @@
+{
+  "name": "aquanest-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": { "run": "node node/run.js" },
+  "dependencies": { "dotenv": "^16.4.5" }
+}

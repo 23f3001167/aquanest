@@ -1,0 +1,2493 @@
+[
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year + 1 year on membrane",
+    "id": "pure-7",
+    "name": "AquaNest Pure 7",
+    "subtitle": "RO + UV + UF · 7 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "7 L",
+    "badge": "Bestseller",
+    "price": 8499,
+    "mrp": 12499,
+    "stock": 42,
+    "rating": 4.7,
+    "reviews": 1284,
+    "description": "The everyday purifier for Indian kitchens. Seven-stage purification with a 7-litre food-grade tank, mineral retention and a filter-change indicator that actually tells you which stage to replace.",
+    "highlights": [
+      "7-stage RO + UV + UF purification",
+      "Mineral retention technology",
+      "Filter change indicator",
+      "Works up to 2000 TDS"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + UF + TDS control"
+      ],
+      [
+        "Storage",
+        "7 litres, food-grade ABS"
+      ],
+      [
+        "Flow rate",
+        "12 L/hour"
+      ],
+      [
+        "Power",
+        "45 W"
+      ],
+      [
+        "Installation",
+        "Wall-mounted, free installation"
+      ]
+    ],
+    "photo": "pure-7.jpg",
+    "photoQuery": "RO UV water purifier white wall mounted 7 litre product",
+    "dealerPrice": 6290
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pure-7-copper",
+    "name": "AquaNest Pure 7 Copper",
+    "subtitle": "RO + UV + Copper · 7 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "7 L",
+    "price": 9999,
+    "mrp": 14499,
+    "rating": 4.6,
+    "reviews": 642,
+    "description": "Copper-infused water without the metallic aftertaste. The copper cartridge sits after the RO stage so you get the mineral benefit and none of the bitterness.",
+    "highlights": [
+      "Active copper cartridge",
+      "7-stage purification",
+      "Tamper-proof tank lid",
+      "Low water wastage"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + Copper + TDS control"
+      ],
+      [
+        "Storage",
+        "7 litres"
+      ],
+      [
+        "Flow rate",
+        "12 L/hour"
+      ],
+      [
+        "Power",
+        "45 W"
+      ]
+    ],
+    "photo": "pure-7-copper.jpg",
+    "photoQuery": "copper RO water purifier white black product photo",
+    "dealerPrice": 7400,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "alpine-9",
+    "name": "AquaNest Alpine 9",
+    "subtitle": "RO + UV + UF · 9 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "9 L",
+    "badge": "New",
+    "price": 11499,
+    "mrp": 15999,
+    "rating": 4.8,
+    "reviews": 388,
+    "description": "A bigger tank for bigger families. The Alpine 9 keeps a full nine litres ready and switches to a low-waste flush cycle every 30 litres.",
+    "highlights": [
+      "9 L high-capacity tank",
+      "Low-waste flush cycle",
+      "Stainless steel panel",
+      "Silent operation under 40 dB"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + UF + TDS control"
+      ],
+      [
+        "Storage",
+        "9 litres"
+      ],
+      [
+        "Flow rate",
+        "15 L/hour"
+      ],
+      [
+        "Power",
+        "50 W"
+      ]
+    ],
+    "photo": "alpine-9.jpg",
+    "photoQuery": "RO water purifier 9 litre grey stainless panel product photo",
+    "dealerPrice": 8510,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "alpine-9-alkaline",
+    "name": "AquaNest Alpine 9 Alkaline",
+    "subtitle": "RO + Alkaline · 9 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "9 L",
+    "price": 13499,
+    "mrp": 18499,
+    "rating": 4.6,
+    "reviews": 214,
+    "description": "Alkaline water at pH 8.5–9.5 with a balanced mineral profile. Built for households that want the taste of packaged mineral water at home.",
+    "highlights": [
+      "pH 8.5–9.5 alkaline water",
+      "9 L tank",
+      "Copper + alkaline combo available",
+      "Zero pressure installation"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + Alkaline + UV"
+      ],
+      [
+        "Storage",
+        "9 litres"
+      ],
+      [
+        "pH range",
+        "8.5 – 9.5"
+      ],
+      [
+        "Power",
+        "50 W"
+      ]
+    ],
+    "photo": "alpine-9-alkaline.jpg",
+    "photoQuery": "alkaline RO water purifier black product photo",
+    "dealerPrice": 9990,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "nimbus-11",
+    "name": "AquaNest Nimbus 11",
+    "subtitle": "RO + UV + TDS · 11 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "11 L",
+    "price": 14999,
+    "mrp": 19999,
+    "rating": 4.7,
+    "reviews": 176,
+    "description": "Our largest wall-mounted model. Eleven litres of storage, a full-width glass touch panel and app-based filter tracking.",
+    "highlights": [
+      "11 L storage",
+      "Glass touch panel",
+      "App filter tracking",
+      "Dual filtration mode"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + UF + TDS"
+      ],
+      [
+        "Storage",
+        "11 litres"
+      ],
+      [
+        "Flow rate",
+        "18 L/hour"
+      ],
+      [
+        "Power",
+        "55 W"
+      ]
+    ],
+    "photo": "nimbus-11.jpg",
+    "photoQuery": "water purifier glass touch panel 11 litre product photo",
+    "dealerPrice": 11100,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "nimbus-copper",
+    "name": "AquaNest Nimbus Copper",
+    "subtitle": "RO + Copper + UV · 11 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "11 L",
+    "badge": "Premium",
+    "price": 16999,
+    "mrp": 22999,
+    "rating": 4.8,
+    "reviews": 142,
+    "description": "Copper body, copper cartridge, glass front. The Nimbus Copper is the statement piece of the range and still runs on a standard 45 W adapter.",
+    "highlights": [
+      "Copper-finish body",
+      "Active copper + alkaline",
+      "11 L tank",
+      "Whisper-quiet pump"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + Copper + Alkaline"
+      ],
+      [
+        "Storage",
+        "11 litres"
+      ],
+      [
+        "Finish",
+        "Brushed copper"
+      ],
+      [
+        "Power",
+        "55 W"
+      ]
+    ],
+    "photo": "nimbus-copper.jpg",
+    "photoQuery": "copper finish water purifier premium product photo",
+    "dealerPrice": 12580,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "slim-under-sink",
+    "name": "AquaNest Slim Under-Sink",
+    "subtitle": "RO + UV · Under counter",
+    "category": "purifiers",
+    "type": "Under-sink",
+    "capacity": "8 L",
+    "price": 12499,
+    "mrp": 16999,
+    "rating": 4.5,
+    "reviews": 98,
+    "description": "Fits under a standard 24-inch cabinet and frees the wall completely. Comes with a brushed-steel faucet and a leak sensor.",
+    "highlights": [
+      "Under-counter footprint",
+      "Leak sensor",
+      "Steel faucet included",
+      "8 L pressurised tank"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + TDS"
+      ],
+      [
+        "Storage",
+        "8 litres"
+      ],
+      [
+        "Dimensions",
+        "38 × 30 × 42 cm"
+      ],
+      [
+        "Power",
+        "45 W"
+      ]
+    ],
+    "photo": "slim-under-sink.jpg",
+    "photoQuery": "under sink RO water purifier product photo",
+    "dealerPrice": 9250,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "uv-slim",
+    "name": "AquaNest UV Slim",
+    "subtitle": "UV + UF · 5 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "5 L",
+    "price": 5999,
+    "mrp": 8499,
+    "rating": 4.3,
+    "reviews": 260,
+    "description": "For municipal water that is already low on TDS. No storage pump, no waste water — just UV and UF in a compact 5-litre body.",
+    "highlights": [
+      "Zero water wastage",
+      "No pump, silent",
+      "5 L tank",
+      "Ideal for TDS below 300"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "UV + UF"
+      ],
+      [
+        "Storage",
+        "5 litres"
+      ],
+      [
+        "Flow rate",
+        "10 L/hour"
+      ],
+      [
+        "Power",
+        "25 W"
+      ]
+    ],
+    "photo": "uv-slim.jpg",
+    "photoQuery": "UV water purifier slim white product photo",
+    "dealerPrice": 4440,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "hot-normal",
+    "name": "AquaNest Hot & Normal",
+    "subtitle": "RO + UV + Instant hot · 8 L",
+    "category": "purifiers",
+    "type": "Wall-mounted",
+    "capacity": "8 L",
+    "badge": "New",
+    "price": 18999,
+    "mrp": 24999,
+    "rating": 4.6,
+    "reviews": 61,
+    "description": "Instant hot water at 90 °C from the same purifier. Child lock, dry-boil protection and a separate hot tank so cold drinking water is never affected.",
+    "highlights": [
+      "Instant 90 °C hot water",
+      "Child lock",
+      "Dual tanks",
+      "Dry-boil protection"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + UF"
+      ],
+      [
+        "Hot tank",
+        "1.5 litres"
+      ],
+      [
+        "Cold tank",
+        "8 litres"
+      ],
+      [
+        "Power",
+        "1800 W (heating)"
+      ]
+    ],
+    "photo": "hot-normal.jpg",
+    "photoQuery": "hot and normal water purifier appliance product photo",
+    "dealerPrice": 14060,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 1,
+    "warranty": "1 year",
+    "id": "commercial-25",
+    "name": "AquaNest Commercial 25",
+    "subtitle": "25 LPH RO plant",
+    "category": "purifiers",
+    "type": "Commercial",
+    "capacity": "25 LPH",
+    "price": 24999,
+    "mrp": 32999,
+    "rating": 4.7,
+    "reviews": 48,
+    "description": "A compact commercial RO for cafés, clinics and small offices. Stainless frame, 25 litres per hour, and a front panel that shows TDS in and out.",
+    "highlights": [
+      "25 L/hour output",
+      "SS 304 frame",
+      "TDS in/out display",
+      "Runs on single phase"
+    ],
+    "specs": [
+      [
+        "Output",
+        "25 L/hour"
+      ],
+      [
+        "Membranes",
+        "2 × 100 GPD"
+      ],
+      [
+        "Frame",
+        "Stainless steel 304"
+      ],
+      [
+        "Power",
+        "370 W"
+      ]
+    ],
+    "photo": "commercial-25.jpg",
+    "photoQuery": "commercial RO water plant stainless steel 25 lph product photo",
+    "dealerPrice": 18500,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 1,
+    "warranty": "1 year",
+    "id": "commercial-50",
+    "name": "AquaNest Commercial 50",
+    "subtitle": "50 LPH RO plant",
+    "category": "purifiers",
+    "type": "Commercial",
+    "capacity": "50 LPH",
+    "price": 42999,
+    "mrp": 54999,
+    "rating": 4.8,
+    "reviews": 27,
+    "description": "Twin-membrane commercial plant with auto-flush and a 100-litre food-grade storage tank. Built for canteens and guest houses.",
+    "highlights": [
+      "50 L/hour output",
+      "Auto flush",
+      "100 L storage included",
+      "Low-pressure cutoff"
+    ],
+    "specs": [
+      [
+        "Output",
+        "50 L/hour"
+      ],
+      [
+        "Membranes",
+        "4 × 100 GPD"
+      ],
+      [
+        "Storage",
+        "100 litres"
+      ],
+      [
+        "Power",
+        "750 W"
+      ]
+    ],
+    "photo": "commercial-50.jpg",
+    "photoQuery": "industrial RO water plant 50 lph stainless product photo",
+    "dealerPrice": 31820,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-floor",
+    "name": "AquaNest Floor Dispenser",
+    "subtitle": "Hot + Cold · Floor standing",
+    "category": "dispensers",
+    "type": "Floor standing",
+    "badge": "Bestseller",
+    "price": 8999,
+    "mrp": 12499,
+    "rating": 4.6,
+    "reviews": 412,
+    "description": "A quiet floor-standing dispenser with separate hot and cold taps, a drip tray that lifts out for cleaning and a child-safe hot tap.",
+    "highlights": [
+      "Hot & cold taps",
+      "Child-safe hot lock",
+      "Removable drip tray",
+      "Fits 20 L bubble-top cans"
+    ],
+    "specs": [
+      [
+        "Cooling",
+        "3 L/hour"
+      ],
+      [
+        "Heating",
+        "5 L/hour"
+      ],
+      [
+        "Power",
+        "550 W"
+      ],
+      [
+        "Can type",
+        "20 L bubble top"
+      ]
+    ],
+    "photo": "dispenser-floor.jpg",
+    "photoQuery": "water dispenser hot cold floor standing white product photo",
+    "dealerPrice": 6660,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-tabletop",
+    "name": "AquaNest Tabletop Dispenser",
+    "subtitle": "Hot + Normal · Tabletop",
+    "category": "dispensers",
+    "type": "Tabletop",
+    "price": 5499,
+    "mrp": 7499,
+    "rating": 4.4,
+    "reviews": 233,
+    "description": "Small enough for a counter, sturdy enough for daily use. Two taps, a 2.5-litre hot tank and a matte finish that hides fingerprints.",
+    "highlights": [
+      "Compact footprint",
+      "2.5 L hot tank",
+      "Matte anti-fingerprint body",
+      "Low standby power"
+    ],
+    "specs": [
+      [
+        "Cooling",
+        "2 L/hour"
+      ],
+      [
+        "Heating",
+        "4 L/hour"
+      ],
+      [
+        "Power",
+        "420 W"
+      ],
+      [
+        "Can type",
+        "20 L bubble top"
+      ]
+    ],
+    "photo": "dispenser-tabletop.jpg",
+    "photoQuery": "tabletop water dispenser product photo white background",
+    "dealerPrice": 4070,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-bottom-load",
+    "name": "AquaNest Bottom Load Dispenser",
+    "subtitle": "Hot + Cold · Bottom loading",
+    "category": "dispensers",
+    "type": "Floor standing",
+    "price": 16999,
+    "mrp": 21999,
+    "rating": 4.7,
+    "reviews": 89,
+    "description": "No lifting cans above your head. The bottom-loading cabinet takes a 20-litre can at floor level and pumps it up quietly.",
+    "highlights": [
+      "Bottom-loading cabinet",
+      "No heavy lifting",
+      "Hot & cold",
+      "Stainless drip tray"
+    ],
+    "specs": [
+      [
+        "Cooling",
+        "3.5 L/hour"
+      ],
+      [
+        "Heating",
+        "5 L/hour"
+      ],
+      [
+        "Power",
+        "600 W"
+      ],
+      [
+        "Can type",
+        "20 L bottom load"
+      ]
+    ],
+    "photo": "dispenser-bottom-load.jpg",
+    "photoQuery": "bottom loading water dispenser product photo",
+    "dealerPrice": 12580,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-copper",
+    "name": "AquaNest Copper Dispenser",
+    "subtitle": "Hot + Cold · Copper tank",
+    "category": "dispensers",
+    "type": "Floor standing",
+    "price": 18999,
+    "mrp": 24999,
+    "rating": 4.5,
+    "reviews": 44,
+    "description": "A copper-lined hot tank and a brushed copper accent panel. The water stays warmer longer, so it reheats less often.",
+    "highlights": [
+      "Copper-lined hot tank",
+      "Brushed copper panel",
+      "Hot & cold",
+      "Energy saver mode"
+    ],
+    "specs": [
+      [
+        "Cooling",
+        "3 L/hour"
+      ],
+      [
+        "Heating",
+        "6 L/hour"
+      ],
+      [
+        "Power",
+        "650 W"
+      ],
+      [
+        "Can type",
+        "20 L bubble top"
+      ]
+    ],
+    "photo": "dispenser-copper.jpg",
+    "photoQuery": "copper water dispenser appliance product photo",
+    "dealerPrice": 14060,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-ro",
+    "name": "AquaNest Dispenser + RO",
+    "subtitle": "Purifier cum dispenser · 10 L",
+    "category": "dispensers",
+    "type": "Floor standing",
+    "capacity": "10 L",
+    "badge": "New",
+    "price": 21999,
+    "mrp": 28999,
+    "rating": 4.7,
+    "reviews": 36,
+    "description": "A dispenser with a built-in RO, so you fill it from the tap instead of buying cans. Ten-litre tank, hot and cold taps.",
+    "highlights": [
+      "Built-in RO + UV",
+      "No cans needed",
+      "10 L tank",
+      "Hot & cold"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + TDS"
+      ],
+      [
+        "Storage",
+        "10 litres"
+      ],
+      [
+        "Power",
+        "620 W"
+      ],
+      [
+        "Water source",
+        "Direct tap connection"
+      ]
+    ],
+    "photo": "dispenser-ro.jpg",
+    "photoQuery": "water dispenser with built in purifier product photo",
+    "dealerPrice": 16280,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-mini",
+    "name": "AquaNest Mini Dispenser",
+    "subtitle": "Normal · 12 L",
+    "category": "dispensers",
+    "type": "Tabletop",
+    "capacity": "12 L",
+    "price": 3499,
+    "mrp": 4999,
+    "rating": 4.2,
+    "reviews": 178,
+    "description": "A manual 12-litre dispenser for guest rooms and small offices. No power, no noise, just a reliable float valve and a steel tap.",
+    "highlights": [
+      "No electricity",
+      "12 L capacity",
+      "Steel tap",
+      "Wall or counter mount"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "12 litres"
+      ],
+      [
+        "Material",
+        "Food-grade PP"
+      ],
+      [
+        "Tap",
+        "Stainless steel"
+      ],
+      [
+        "Mount",
+        "Counter / wall"
+      ]
+    ],
+    "photo": "dispenser-mini.jpg",
+    "photoQuery": "manual water dispenser 12 litre product photo",
+    "dealerPrice": 2590,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-steel",
+    "name": "AquaNest Steel Dispenser",
+    "subtitle": "Hot + Cold · Stainless body",
+    "category": "dispensers",
+    "type": "Floor standing",
+    "price": 23999,
+    "mrp": 30999,
+    "rating": 4.8,
+    "reviews": 31,
+    "description": "A stainless-steel dispenser built for reception areas. Fingerprint-resistant coating, hot and cold, and a lockable water inlet.",
+    "highlights": [
+      "SS 304 body",
+      "Lockable inlet",
+      "Hot & cold",
+      "Reception-grade finish"
+    ],
+    "specs": [
+      [
+        "Cooling",
+        "4 L/hour"
+      ],
+      [
+        "Heating",
+        "6 L/hour"
+      ],
+      [
+        "Power",
+        "700 W"
+      ],
+      [
+        "Can type",
+        "20 L bubble top"
+      ]
+    ],
+    "photo": "dispenser-steel.jpg",
+    "photoQuery": "stainless steel water dispenser hot cold product photo",
+    "dealerPrice": 17760,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "dispenser-digital",
+    "name": "AquaNest Digital Dispenser",
+    "subtitle": "Hot + Cold · Touch panel",
+    "category": "dispensers",
+    "type": "Floor standing",
+    "badge": "Premium",
+    "price": 26999,
+    "mrp": 34999,
+    "rating": 4.6,
+    "reviews": 22,
+    "description": "Touch-select temperature, a digital water-level window and an auto-eco mode that cuts standby draw to 0.8 W.",
+    "highlights": [
+      "Touch temperature select",
+      "Digital level window",
+      "Eco standby 0.8 W",
+      "Hot & cold"
+    ],
+    "specs": [
+      [
+        "Cooling",
+        "4 L/hour"
+      ],
+      [
+        "Heating",
+        "6 L/hour"
+      ],
+      [
+        "Display",
+        "Capacitive touch"
+      ],
+      [
+        "Power",
+        "700 W"
+      ]
+    ],
+    "photo": "dispenser-digital.jpg",
+    "photoQuery": "digital touch water dispenser appliance product photo",
+    "dealerPrice": 19980,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pump-booster-05",
+    "name": "AquaNest Booster 0.5 HP",
+    "subtitle": "Pressure booster pump",
+    "category": "pumps",
+    "type": "Booster",
+    "price": 4299,
+    "mrp": 5999,
+    "rating": 4.6,
+    "reviews": 521,
+    "badge": "Bestseller",
+    "description": "Restores pressure to a weak overhead line. Brass impeller, thermal cutoff and a 1-year replacement warranty on the motor.",
+    "highlights": [
+      "0.5 HP brass impeller",
+      "Thermal overload cutoff",
+      "Silent 52 dB operation",
+      "1-year motor warranty"
+    ],
+    "specs": [
+      [
+        "Power",
+        "0.5 HP / 370 W"
+      ],
+      [
+        "Head",
+        "up to 24 m"
+      ],
+      [
+        "Flow",
+        "35 L/min"
+      ],
+      [
+        "Inlet / outlet",
+        "25 mm"
+      ]
+    ],
+    "photo": "pump-booster-05.jpg",
+    "photoQuery": "water pressure booster pump brass product photo white background",
+    "dealerPrice": 3180,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pump-booster-10",
+    "name": "AquaNest Booster 1 HP",
+    "subtitle": "Pressure booster pump",
+    "category": "pumps",
+    "type": "Booster",
+    "price": 6499,
+    "mrp": 8999,
+    "rating": 4.6,
+    "reviews": 287,
+    "description": "For two-storey homes and multiple bathrooms. The 1 HP motor holds 2.5 bar at the second-floor tap.",
+    "highlights": [
+      "1 HP motor",
+      "2.5 bar at second floor",
+      "Auto start/stop",
+      "Stainless shaft"
+    ],
+    "specs": [
+      [
+        "Power",
+        "1 HP / 750 W"
+      ],
+      [
+        "Head",
+        "up to 36 m"
+      ],
+      [
+        "Flow",
+        "55 L/min"
+      ],
+      [
+        "Inlet / outlet",
+        "25 mm"
+      ]
+    ],
+    "photo": "pump-booster-10.jpg",
+    "photoQuery": "1 HP water booster pump product photo",
+    "dealerPrice": 4810,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pump-submersible-05",
+    "name": "AquaNest Submersible 0.5 HP",
+    "subtitle": "Borewell pump",
+    "category": "pumps",
+    "type": "Submersible",
+    "price": 7999,
+    "mrp": 10999,
+    "rating": 4.5,
+    "reviews": 164,
+    "description": "A stainless-bodied submersible for narrow borewells. Runs dry-safe with an external control box.",
+    "highlights": [
+      "SS 304 body",
+      "Dry-run protection",
+      "Fits 100 mm bore",
+      "Control box included"
+    ],
+    "specs": [
+      [
+        "Power",
+        "0.5 HP"
+      ],
+      [
+        "Max head",
+        "45 m"
+      ],
+      [
+        "Flow",
+        "45 L/min"
+      ],
+      [
+        "Bore size",
+        "100 mm"
+      ]
+    ],
+    "photo": "pump-submersible-05.jpg",
+    "photoQuery": "submersible borewell pump stainless steel product photo",
+    "dealerPrice": 5920,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pump-submersible-10",
+    "name": "AquaNest Submersible 1 HP",
+    "subtitle": "Borewell pump",
+    "category": "pumps",
+    "type": "Submersible",
+    "price": 11999,
+    "mrp": 15999,
+    "rating": 4.5,
+    "reviews": 96,
+    "description": "Higher head for deep bores. Sand-resistant stages and a 12-metre cable with a sealed joint.",
+    "highlights": [
+      "1 HP, 60 m head",
+      "Sand-resistant stages",
+      "12 m cable",
+      "Sealed cable joint"
+    ],
+    "specs": [
+      [
+        "Power",
+        "1 HP"
+      ],
+      [
+        "Max head",
+        "60 m"
+      ],
+      [
+        "Flow",
+        "60 L/min"
+      ],
+      [
+        "Bore size",
+        "100 mm"
+      ]
+    ],
+    "photo": "pump-submersible-10.jpg",
+    "photoQuery": "1 HP submersible water pump product photo",
+    "dealerPrice": 8880,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pump-ro-100",
+    "name": "AquaNest RO Pump 100 GPD",
+    "subtitle": "Diaphragm pump",
+    "category": "pumps",
+    "type": "RO booster",
+    "price": 1499,
+    "mrp": 2199,
+    "rating": 4.4,
+    "reviews": 389,
+    "description": "The standard 100 GPD diaphragm booster for domestic RO. Quiet rubber mounts and a 24 V DC motor that tolerates low input pressure.",
+    "highlights": [
+      "100 GPD output",
+      "24 V DC",
+      "Quiet rubber mounts",
+      "Fits most domestic RO"
+    ],
+    "specs": [
+      [
+        "Flow",
+        "100 GPD"
+      ],
+      [
+        "Voltage",
+        "24 V DC"
+      ],
+      [
+        "Pressure",
+        "80 psi"
+      ],
+      [
+        "Inlet",
+        "1/4 inch"
+      ]
+    ],
+    "photo": "pump-ro-100.jpg",
+    "photoQuery": "RO booster pump 100 gpd product photo",
+    "dealerPrice": 1110,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pump-ro-300",
+    "name": "AquaNest RO Pump 300 GPD",
+    "subtitle": "Diaphragm pump",
+    "category": "pumps",
+    "type": "RO booster",
+    "price": 2799,
+    "mrp": 3999,
+    "rating": 4.5,
+    "reviews": 142,
+    "description": "For commercial RO skids and high-TDS homes. Higher flow with the same 24 V footprint.",
+    "highlights": [
+      "300 GPD output",
+      "24 V DC",
+      "Continuous duty",
+      "Brass head"
+    ],
+    "specs": [
+      [
+        "Flow",
+        "300 GPD"
+      ],
+      [
+        "Voltage",
+        "24 V DC"
+      ],
+      [
+        "Pressure",
+        "110 psi"
+      ],
+      [
+        "Inlet",
+        "1/4 inch"
+      ]
+    ],
+    "photo": "pump-ro-300.jpg",
+    "photoQuery": "RO diaphragm pump 300 gpd product photo",
+    "dealerPrice": 2070,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "pump-pressure-15",
+    "name": "AquaNest Pressure Pump 1.5 HP",
+    "subtitle": "Centrifugal",
+    "category": "pumps",
+    "type": "Centrifugal",
+    "price": 9499,
+    "mrp": 12999,
+    "rating": 4.4,
+    "reviews": 58,
+    "description": "A cast-iron centrifugal for garden lines and farmhouses. Self-priming to 8 metres.",
+    "highlights": [
+      "1.5 HP cast iron body",
+      "Self-priming 8 m",
+      "Garden & farm use",
+      "Thermal cutoff"
+    ],
+    "specs": [
+      [
+        "Power",
+        "1.5 HP"
+      ],
+      [
+        "Head",
+        "up to 42 m"
+      ],
+      [
+        "Flow",
+        "120 L/min"
+      ],
+      [
+        "Inlet / outlet",
+        "50 mm"
+      ]
+    ],
+    "photo": "pump-pressure-15.jpg",
+    "photoQuery": "centrifugal water pump 1.5 hp product photo",
+    "dealerPrice": 7030,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 1,
+    "warranty": "1 year",
+    "id": "pump-solar",
+    "name": "AquaNest Solar Pump Kit",
+    "subtitle": "DC submersible + panel",
+    "category": "pumps",
+    "type": "Solar",
+    "badge": "New",
+    "price": 18999,
+    "mrp": 25999,
+    "rating": 4.3,
+    "reviews": 19,
+    "description": "A 1 HP DC submersible with a 300 W panel and controller. No grid connection, no diesel, no running cost.",
+    "highlights": [
+      "1 HP DC submersible",
+      "300 W panel included",
+      "MPPT controller",
+      "Zero running cost"
+    ],
+    "specs": [
+      [
+        "Power",
+        "1 HP DC"
+      ],
+      [
+        "Panel",
+        "300 W poly"
+      ],
+      [
+        "Max head",
+        "40 m"
+      ],
+      [
+        "Controller",
+        "MPPT"
+      ]
+    ],
+    "photo": "pump-solar.jpg",
+    "photoQuery": "solar water pump kit panel product photo",
+    "dealerPrice": 14060,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-sediment",
+    "name": "Sediment Filter 5 Micron",
+    "subtitle": "Spun cartridge · 10 inch",
+    "category": "filters",
+    "type": "Pre-filter",
+    "price": 249,
+    "mrp": 399,
+    "rating": 4.7,
+    "reviews": 1542,
+    "stock": 240,
+    "description": "The first line of defence. Traps sand, rust and silt before they reach the membrane. Replace every three months.",
+    "highlights": [
+      "5 micron rating",
+      "10-inch standard fit",
+      "Food-grade PP",
+      "Pack of 1"
+    ],
+    "specs": [
+      [
+        "Micron",
+        "5 µm"
+      ],
+      [
+        "Size",
+        "10 inch"
+      ],
+      [
+        "Material",
+        "Polypropylene"
+      ],
+      [
+        "Life",
+        "3 months"
+      ]
+    ],
+    "photo": "filter-sediment.jpg",
+    "photoQuery": "sediment filter cartridge 10 inch product photo",
+    "dealerPrice": 180
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-carbon-block",
+    "name": "Carbon Block Filter",
+    "subtitle": "CTO · 10 inch",
+    "category": "filters",
+    "type": "Pre-filter",
+    "price": 349,
+    "mrp": 549,
+    "rating": 4.6,
+    "reviews": 967,
+    "stock": 180,
+    "description": "Coconut-shell carbon block that pulls chlorine and colour out of the feed water and protects the RO membrane.",
+    "highlights": [
+      "Coconut shell carbon",
+      "Chlorine removal 95%",
+      "10-inch standard",
+      "Food-grade binder"
+    ],
+    "specs": [
+      [
+        "Type",
+        "CTO block"
+      ],
+      [
+        "Size",
+        "10 inch"
+      ],
+      [
+        "Life",
+        "6 months"
+      ],
+      [
+        "Max pressure",
+        "125 psi"
+      ]
+    ],
+    "photo": "filter-carbon-block.jpg",
+    "photoQuery": "carbon block filter cartridge product photo",
+    "dealerPrice": 260
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-gac",
+    "name": "Granular Carbon Filter",
+    "subtitle": "GAC · 10 inch",
+    "category": "filters",
+    "type": "Pre-filter",
+    "price": 299,
+    "mrp": 449,
+    "rating": 4.4,
+    "reviews": 421,
+    "description": "Loose granular carbon for high-chlorine municipal supply. Good flow, low pressure drop.",
+    "highlights": [
+      "High flow",
+      "Low pressure drop",
+      "10-inch standard",
+      "Chlorine & odour removal"
+    ],
+    "specs": [
+      [
+        "Type",
+        "GAC"
+      ],
+      [
+        "Size",
+        "10 inch"
+      ],
+      [
+        "Life",
+        "4 months"
+      ],
+      [
+        "Media",
+        "Activated carbon"
+      ]
+    ],
+    "photo": "filter-gac.jpg",
+    "photoQuery": "granular activated carbon filter cartridge product photo",
+    "dealerPrice": 220,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-membrane-80",
+    "name": "RO Membrane 80 GPD",
+    "subtitle": "TFC membrane",
+    "category": "filters",
+    "type": "Membrane",
+    "price": 1299,
+    "mrp": 1899,
+    "rating": 4.7,
+    "reviews": 812,
+    "stock": 120,
+    "description": "Thin-film composite membrane with 96% salt rejection. Fits standard 1812 housings.",
+    "highlights": [
+      "80 GPD",
+      "96% rejection",
+      "1812 housing",
+      "Up to 2000 TDS feed"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "80 GPD"
+      ],
+      [
+        "Rejection",
+        "96%"
+      ],
+      [
+        "Housing",
+        "1812"
+      ],
+      [
+        "Max TDS",
+        "2000 ppm"
+      ]
+    ],
+    "photo": "filter-membrane-80.jpg",
+    "photoQuery": "RO membrane 80 gpd product photo white background",
+    "dealerPrice": 960
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-membrane-100",
+    "name": "RO Membrane 100 GPD",
+    "subtitle": "TFC membrane",
+    "category": "filters",
+    "type": "Membrane",
+    "price": 1599,
+    "mrp": 2299,
+    "rating": 4.7,
+    "reviews": 623,
+    "stock": 96,
+    "description": "The higher-flow membrane for bigger families and low-pressure lines. Same 1812 body.",
+    "highlights": [
+      "100 GPD",
+      "Low-pressure friendly",
+      "96% rejection",
+      "1812 housing"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "100 GPD"
+      ],
+      [
+        "Rejection",
+        "96%"
+      ],
+      [
+        "Housing",
+        "1812"
+      ],
+      [
+        "Max TDS",
+        "2000 ppm"
+      ]
+    ],
+    "photo": "filter-membrane-100.jpg",
+    "photoQuery": "RO membrane 100 gpd product photo",
+    "dealerPrice": 1180
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-uv-lamp",
+    "name": "UV Lamp 11 W",
+    "subtitle": "Inline steriliser tube",
+    "category": "filters",
+    "type": "UV",
+    "price": 749,
+    "mrp": 1099,
+    "rating": 4.5,
+    "reviews": 344,
+    "description": "Genuine 11 W quartz UV tube with a 9,000-hour life. Fits standard inline UV housings.",
+    "highlights": [
+      "11 W quartz tube",
+      "9,000 hour life",
+      "Inline housing fit",
+      "254 nm wavelength"
+    ],
+    "specs": [
+      [
+        "Power",
+        "11 W"
+      ],
+      [
+        "Life",
+        "9,000 hours"
+      ],
+      [
+        "Wavelength",
+        "254 nm"
+      ],
+      [
+        "Length",
+        "212 mm"
+      ]
+    ],
+    "photo": "filter-uv-lamp.jpg",
+    "photoQuery": "UV lamp tube water purifier 11 watt product photo",
+    "dealerPrice": 550,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-alkaline",
+    "name": "Alkaline Cartridge",
+    "subtitle": "pH boost · inline",
+    "category": "filters",
+    "type": "Post-filter",
+    "price": 899,
+    "mrp": 1299,
+    "rating": 4.5,
+    "reviews": 208,
+    "description": "Raises pH to 8.5–9.5 with natural mineral media. Adds calcium and magnesium without a metallic taste.",
+    "highlights": [
+      "pH 8.5–9.5",
+      "Mineral media",
+      "Inline 1/4 inch",
+      "6-month life"
+    ],
+    "specs": [
+      [
+        "pH lift",
+        "+1.5 to +2.0"
+      ],
+      [
+        "Connection",
+        "1/4 inch"
+      ],
+      [
+        "Life",
+        "6 months"
+      ],
+      [
+        "Media",
+        "Natural minerals"
+      ]
+    ],
+    "photo": "filter-alkaline.jpg",
+    "photoQuery": "alkaline water filter cartridge product photo",
+    "dealerPrice": 670,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-copper",
+    "name": "Copper Cartridge",
+    "subtitle": "Active copper · inline",
+    "category": "filters",
+    "type": "Post-filter",
+    "price": 1099,
+    "mrp": 1599,
+    "rating": 4.6,
+    "reviews": 176,
+    "description": "Copper-impregnated media that releases a controlled amount of copper into drinking water. Fits the same inline housing as the alkaline cartridge.",
+    "highlights": [
+      "Active copper media",
+      "Controlled release",
+      "Inline fit",
+      "6-month life"
+    ],
+    "specs": [
+      [
+        "Media",
+        "Copper-infused carbon"
+      ],
+      [
+        "Connection",
+        "1/4 inch"
+      ],
+      [
+        "Life",
+        "6 months"
+      ],
+      [
+        "Copper release",
+        "300–500 ppb"
+      ]
+    ],
+    "photo": "filter-copper.jpg",
+    "photoQuery": "copper water filter cartridge product photo",
+    "dealerPrice": 810,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-post-carbon",
+    "name": "Post Carbon Filter",
+    "subtitle": "Inline polisher",
+    "category": "filters",
+    "type": "Post-filter",
+    "price": 399,
+    "mrp": 649,
+    "rating": 4.5,
+    "reviews": 688,
+    "description": "The last stage before the tap. Polishes taste and removes any residual odour from storage.",
+    "highlights": [
+      "Inline 1/4 inch",
+      "Taste polishing",
+      "Quick-fit",
+      "6-month life"
+    ],
+    "specs": [
+      [
+        "Connection",
+        "1/4 inch"
+      ],
+      [
+        "Life",
+        "6 months"
+      ],
+      [
+        "Media",
+        "Activated carbon"
+      ],
+      [
+        "Length",
+        "10 inch"
+      ]
+    ],
+    "photo": "filter-post-carbon.jpg",
+    "photoQuery": "inline post carbon water filter product photo",
+    "dealerPrice": 300,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-mineral",
+    "name": "Mineral Cartridge",
+    "subtitle": "TDS balancer",
+    "category": "filters",
+    "type": "Post-filter",
+    "price": 849,
+    "mrp": 1249,
+    "rating": 4.4,
+    "reviews": 154,
+    "description": "Adds back the minerals an RO strips out. Keeps TDS in the 80–150 range for better taste.",
+    "highlights": [
+      "TDS 80–150",
+      "Inline fit",
+      "6-month life",
+      "No pump needed"
+    ],
+    "specs": [
+      [
+        "Connection",
+        "1/4 inch"
+      ],
+      [
+        "Life",
+        "6 months"
+      ],
+      [
+        "Media",
+        "Mineral stones"
+      ],
+      [
+        "TDS target",
+        "80–150 ppm"
+      ]
+    ],
+    "photo": "filter-mineral.jpg",
+    "photoQuery": "mineral water filter cartridge product photo",
+    "dealerPrice": 630,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 1,
+    "warranty": "1 year",
+    "id": "filter-antiscalant",
+    "name": "Antiscalant Dosing Kit",
+    "subtitle": "For high-TDS water",
+    "category": "filters",
+    "type": "Dosing",
+    "price": 2499,
+    "mrp": 3499,
+    "rating": 4.3,
+    "reviews": 42,
+    "description": "A small dosing pump and a litre of food-grade antiscalant. Extends membrane life on borewell water above 1,500 TDS.",
+    "highlights": [
+      "Dosing pump included",
+      "Food-grade chemical",
+      "For TDS above 1500",
+      "Adjustable dose"
+    ],
+    "specs": [
+      [
+        "Pump",
+        "1.5 L/hour"
+      ],
+      [
+        "Chemical",
+        "1 litre included"
+      ],
+      [
+        "Power",
+        "18 W"
+      ],
+      [
+        "Dose",
+        "Adjustable"
+      ]
+    ],
+    "photo": "filter-antiscalant.jpg",
+    "photoQuery": "antiscalant dosing pump kit product photo",
+    "dealerPrice": 1850,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "filter-tds-controller",
+    "name": "TDS Controller",
+    "subtitle": "Inline blend valve",
+    "category": "filters",
+    "type": "Valve",
+    "price": 649,
+    "mrp": 999,
+    "rating": 4.4,
+    "reviews": 311,
+    "description": "Blends a little raw water back into the purified line so the taste is not flat. Adjustable from 10% to 40%.",
+    "highlights": [
+      "10–40% blend",
+      "Inline 1/4 inch",
+      "No power needed",
+      "Brass body"
+    ],
+    "specs": [
+      [
+        "Blend range",
+        "10–40%"
+      ],
+      [
+        "Connection",
+        "1/4 inch"
+      ],
+      [
+        "Body",
+        "Brass"
+      ],
+      [
+        "Pressure",
+        "up to 125 psi"
+      ]
+    ],
+    "photo": "filter-tds-controller.jpg",
+    "photoQuery": "TDS controller valve water purifier product photo",
+    "dealerPrice": 480,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 1,
+    "warranty": "1 year",
+    "id": "filter-softener",
+    "name": "Water Softener 10 L",
+    "subtitle": "Resin vessel",
+    "category": "filters",
+    "type": "Softener",
+    "price": 4999,
+    "mrp": 6999,
+    "rating": 4.4,
+    "reviews": 63,
+    "description": "Removes hardness before it scales your geyser and purifier. Ten-litre resin vessel with a manual regeneration head.",
+    "highlights": [
+      "10 L resin",
+      "Manual regeneration",
+      "FRP vessel",
+      "Reduces scaling"
+    ],
+    "specs": [
+      [
+        "Resin",
+        "10 litres"
+      ],
+      [
+        "Vessel",
+        "FRP"
+      ],
+      [
+        "Flow",
+        "500 L/hour"
+      ],
+      [
+        "Regeneration",
+        "Manual"
+      ]
+    ],
+    "photo": "filter-softener.jpg",
+    "photoQuery": "water softener resin vessel product photo",
+    "dealerPrice": 3700,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-faucet-copper",
+    "name": "Copper Faucet",
+    "subtitle": "Quarter-turn tap",
+    "category": "spares",
+    "type": "Faucet",
+    "price": 899,
+    "mrp": 1299,
+    "rating": 4.6,
+    "reviews": 432,
+    "description": "Solid brass body with a copper finish and a ceramic cartridge that will not drip. Fits a 32 mm counter hole.",
+    "highlights": [
+      "Solid brass",
+      "Ceramic cartridge",
+      "32 mm hole",
+      "Copper finish"
+    ],
+    "specs": [
+      [
+        "Body",
+        "Brass"
+      ],
+      [
+        "Finish",
+        "Copper"
+      ],
+      [
+        "Hole",
+        "32 mm"
+      ],
+      [
+        "Cartridge",
+        "Ceramic"
+      ]
+    ],
+    "photo": "spare-faucet-copper.jpg",
+    "photoQuery": "copper kitchen faucet tap product photo white background",
+    "dealerPrice": 670,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-faucet-steel",
+    "name": "Steel Faucet",
+    "subtitle": "Quarter-turn tap",
+    "category": "spares",
+    "type": "Faucet",
+    "price": 649,
+    "mrp": 949,
+    "rating": 4.5,
+    "reviews": 286,
+    "description": "Brushed stainless faucet that matches under-sink purifiers. Same ceramic cartridge as the copper tap.",
+    "highlights": [
+      "SS 304 body",
+      "Ceramic cartridge",
+      "32 mm hole",
+      "Brushed finish"
+    ],
+    "specs": [
+      [
+        "Body",
+        "SS 304"
+      ],
+      [
+        "Finish",
+        "Brushed"
+      ],
+      [
+        "Hole",
+        "32 mm"
+      ],
+      [
+        "Cartridge",
+        "Ceramic"
+      ]
+    ],
+    "photo": "spare-faucet-steel.jpg",
+    "photoQuery": "stainless steel water purifier faucet product photo",
+    "dealerPrice": 480,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-tank-8l",
+    "name": "Storage Tank 8 L",
+    "subtitle": "Food-grade ABS",
+    "category": "spares",
+    "type": "Tank",
+    "price": 1299,
+    "mrp": 1799,
+    "rating": 4.5,
+    "reviews": 118,
+    "description": "Replacement eight-litre tank with a sealed lid and float valve. Fits Pure 7 and Alpine 9 bodies.",
+    "highlights": [
+      "8 L capacity",
+      "Float valve included",
+      "Sealed lid",
+      "Food-grade ABS"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "8 litres"
+      ],
+      [
+        "Material",
+        "ABS"
+      ],
+      [
+        "Valve",
+        "Float included"
+      ],
+      [
+        "Fit",
+        "Pure / Alpine"
+      ]
+    ],
+    "photo": "spare-tank-8l.jpg",
+    "photoQuery": "water purifier storage tank replacement product photo",
+    "dealerPrice": 960,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-housing",
+    "name": "Pre-Filter Housing",
+    "subtitle": "10-inch transparent",
+    "category": "spares",
+    "type": "Housing",
+    "price": 549,
+    "mrp": 799,
+    "rating": 4.5,
+    "reviews": 224,
+    "description": "Clear housing so you can see when the cartridge is dirty. Rated to 125 psi with a double O-ring seal.",
+    "highlights": [
+      "Clear body",
+      "125 psi rated",
+      "Double O-ring",
+      "10-inch fit"
+    ],
+    "specs": [
+      [
+        "Size",
+        "10 inch"
+      ],
+      [
+        "Pressure",
+        "125 psi"
+      ],
+      [
+        "Inlet",
+        "1/2 inch"
+      ],
+      [
+        "Material",
+        "AS + PP"
+      ]
+    ],
+    "photo": "spare-housing.jpg",
+    "photoQuery": "water filter housing 10 inch clear product photo",
+    "dealerPrice": 410,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-float-valve",
+    "name": "Float Valve",
+    "subtitle": "1/4 inch",
+    "category": "spares",
+    "type": "Valve",
+    "price": 199,
+    "mrp": 349,
+    "rating": 4.4,
+    "reviews": 512,
+    "stock": 300,
+    "description": "Mechanical float that stops the tank overflowing. Fits most domestic purifier tanks.",
+    "highlights": [
+      "1/4 inch",
+      "Mechanical",
+      "No power",
+      "Universal fit"
+    ],
+    "specs": [
+      [
+        "Size",
+        "1/4 inch"
+      ],
+      [
+        "Type",
+        "Mechanical"
+      ],
+      [
+        "Body",
+        "ABS"
+      ],
+      [
+        "Pressure",
+        "up to 100 psi"
+      ]
+    ],
+    "photo": "spare-float-valve.jpg",
+    "photoQuery": "float valve water tank 1/4 inch product photo",
+    "dealerPrice": 150
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-level-controller",
+    "name": "Water Level Controller",
+    "subtitle": "Automatic cutoff",
+    "category": "spares",
+    "type": "Controller",
+    "price": 1899,
+    "mrp": 2599,
+    "rating": 4.5,
+    "reviews": 176,
+    "description": "Stops the pump before the overhead tank overflows and protects it from dry running. Sensor wire included.",
+    "highlights": [
+      "Auto start/stop",
+      "Dry-run protection",
+      "10 m sensor wire",
+      "230 V AC"
+    ],
+    "specs": [
+      [
+        "Voltage",
+        "230 V AC"
+      ],
+      [
+        "Load",
+        "up to 1.5 HP"
+      ],
+      [
+        "Cable",
+        "10 m"
+      ],
+      [
+        "Mount",
+        "Wall"
+      ]
+    ],
+    "photo": "spare-level-controller.jpg",
+    "photoQuery": "water level controller automatic pump product photo",
+    "dealerPrice": 1410,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-fittings-kit",
+    "name": "Fittings Kit",
+    "subtitle": "28-piece plumbing set",
+    "category": "spares",
+    "type": "Kit",
+    "price": 749,
+    "mrp": 1099,
+    "rating": 4.6,
+    "reviews": 198,
+    "description": "Everything for a fresh installation: elbows, tees, ball valves, PTFE tape and 1/4-inch tubing.",
+    "highlights": [
+      "28 pieces",
+      "Brass + PP",
+      "1/4 inch tubing",
+      "PTFE tape included"
+    ],
+    "specs": [
+      [
+        "Pieces",
+        "28"
+      ],
+      [
+        "Tubing",
+        "3 m"
+      ],
+      [
+        "Material",
+        "Brass / PP"
+      ],
+      [
+        "Use",
+        "RO installation"
+      ]
+    ],
+    "photo": "spare-fittings-kit.jpg",
+    "photoQuery": "RO water purifier fittings kit tubes valves product photo",
+    "dealerPrice": 550,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-service-kit",
+    "name": "Annual Service Kit",
+    "subtitle": "Full filter set",
+    "category": "spares",
+    "type": "Kit",
+    "badge": "Value",
+    "price": 1899,
+    "mrp": 2799,
+    "rating": 4.8,
+    "reviews": 864,
+    "stock": 140,
+    "description": "One box with every consumable for a year: sediment, carbon block, post carbon, mineral cartridge and a spare O-ring set.",
+    "highlights": [
+      "5 consumables",
+      "Fits all AquaNest RO",
+      "Instruction card",
+      "Save 32%"
+    ],
+    "specs": [
+      [
+        "Includes",
+        "Sediment, CTO, post carbon, mineral"
+      ],
+      [
+        "Fits",
+        "All domestic RO models"
+      ],
+      [
+        "Life",
+        "12 months"
+      ],
+      [
+        "O-rings",
+        "Included"
+      ]
+    ],
+    "photo": "spare-service-kit.jpg",
+    "photoQuery": "water purifier filter replacement kit box product photo",
+    "dealerPrice": 1410
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-bracket",
+    "name": "Wall Mount Bracket",
+    "subtitle": "Powder-coated steel",
+    "category": "spares",
+    "type": "Bracket",
+    "price": 399,
+    "mrp": 599,
+    "rating": 4.3,
+    "reviews": 87,
+    "description": "A powder-coated bracket rated for 15 kg. Slots fit the standard 20 cm purifier back plate.",
+    "highlights": [
+      "15 kg rated",
+      "Powder-coated",
+      "Standard 20 cm fit",
+      "Screws included"
+    ],
+    "specs": [
+      [
+        "Load",
+        "15 kg"
+      ],
+      [
+        "Material",
+        "CR steel"
+      ],
+      [
+        "Fit",
+        "20 cm back plate"
+      ],
+      [
+        "Finish",
+        "Powder coat"
+      ]
+    ],
+    "photo": "spare-bracket.jpg",
+    "photoQuery": "wall mount bracket steel product photo white background",
+    "dealerPrice": 300,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-tap-dispenser",
+    "name": "Dispenser Tap Assembly",
+    "subtitle": "Hot + cold pair",
+    "category": "spares",
+    "type": "Tap",
+    "price": 699,
+    "mrp": 999,
+    "rating": 4.4,
+    "reviews": 64,
+    "description": "Replacement tap pair for floor-standing dispensers. Food-grade silicone seals and colour-coded levers.",
+    "highlights": [
+      "Hot + cold pair",
+      "Food-grade seals",
+      "Colour-coded levers",
+      "Push-fit"
+    ],
+    "specs": [
+      [
+        "Pieces",
+        "2"
+      ],
+      [
+        "Seals",
+        "Food-grade silicone"
+      ],
+      [
+        "Fit",
+        "Standard dispensers"
+      ],
+      [
+        "Mount",
+        "Push-fit"
+      ]
+    ],
+    "photo": "spare-tap-dispenser.jpg",
+    "photoQuery": "water dispenser tap replacement product photo",
+    "dealerPrice": 520,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-solenoid",
+    "name": "Solenoid Valve",
+    "subtitle": "24 V DC",
+    "category": "spares",
+    "type": "Valve",
+    "price": 449,
+    "mrp": 699,
+    "rating": 4.4,
+    "reviews": 276,
+    "description": "The auto-cutoff valve that stops the inlet when the tank is full. 24 V DC coil with a 1/4-inch body.",
+    "highlights": [
+      "24 V DC",
+      "1/4 inch",
+      "Auto cutoff",
+      "Quiet coil"
+    ],
+    "specs": [
+      [
+        "Voltage",
+        "24 V DC"
+      ],
+      [
+        "Size",
+        "1/4 inch"
+      ],
+      [
+        "Body",
+        "POM"
+      ],
+      [
+        "Pressure",
+        "up to 125 psi"
+      ]
+    ],
+    "photo": "spare-solenoid.jpg",
+    "photoQuery": "solenoid valve 24v water purifier product photo",
+    "dealerPrice": 330,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-tubing",
+    "name": "RO Tubing 3 m",
+    "subtitle": "1/4 inch PE",
+    "category": "spares",
+    "type": "Tubing",
+    "price": 249,
+    "mrp": 399,
+    "rating": 4.5,
+    "reviews": 342,
+    "description": "Food-grade polyethylene tubing for feed, drain and product lines. Three metres, cut to length.",
+    "highlights": [
+      "3 metres",
+      "Food-grade PE",
+      "1/4 inch OD",
+      "UV stabilised"
+    ],
+    "specs": [
+      [
+        "Length",
+        "3 m"
+      ],
+      [
+        "OD",
+        "1/4 inch"
+      ],
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Use",
+        "Feed / drain"
+      ]
+    ],
+    "photo": "spare-tubing.jpg",
+    "photoQuery": "RO water tubing 1/4 inch product photo",
+    "dealerPrice": 180,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-o-ring",
+    "name": "O-Ring Set",
+    "subtitle": "12-piece assorted",
+    "category": "spares",
+    "type": "Seals",
+    "price": 149,
+    "mrp": 249,
+    "rating": 4.6,
+    "reviews": 611,
+    "stock": 400,
+    "description": "The little kit that stops the leaks. Twelve food-grade O-rings in the three sizes used across the range.",
+    "highlights": [
+      "12 pieces",
+      "3 sizes",
+      "Food-grade rubber",
+      "Leak fix"
+    ],
+    "specs": [
+      [
+        "Pieces",
+        "12"
+      ],
+      [
+        "Sizes",
+        "3"
+      ],
+      [
+        "Material",
+        "Food-grade NBR"
+      ],
+      [
+        "Use",
+        "Housings / valves"
+      ]
+    ],
+    "photo": "spare-o-ring.jpg",
+    "photoQuery": "rubber o ring assortment kit product photo",
+    "dealerPrice": 110
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-membrane-housing",
+    "name": "Membrane Housing",
+    "subtitle": "1812",
+    "category": "spares",
+    "type": "Housing",
+    "price": 799,
+    "mrp": 1199,
+    "rating": 4.4,
+    "reviews": 91,
+    "description": "Replacement 1812 membrane housing with end caps and a pressure-rated body.",
+    "highlights": [
+      "1812 size",
+      "End caps included",
+      "125 psi rated",
+      "Quick-fit"
+    ],
+    "specs": [
+      [
+        "Size",
+        "1812"
+      ],
+      [
+        "Pressure",
+        "125 psi"
+      ],
+      [
+        "Caps",
+        "Included"
+      ],
+      [
+        "Inlet",
+        "1/4 inch"
+      ]
+    ],
+    "photo": "spare-membrane-housing.jpg",
+    "photoQuery": "RO membrane housing 1812 product photo",
+    "dealerPrice": 590,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-smps",
+    "name": "SMPS Adapter 24 V",
+    "subtitle": "2.5 A power supply",
+    "category": "spares",
+    "type": "Adapter",
+    "price": 599,
+    "mrp": 899,
+    "rating": 4.4,
+    "reviews": 203,
+    "description": "Sealed 24 V 2.5 A adapter for the pump and solenoid. Short-circuit and over-voltage protected.",
+    "highlights": [
+      "24 V / 2.5 A",
+      "Sealed body",
+      "Short-circuit safe",
+      "2-pin plug"
+    ],
+    "specs": [
+      [
+        "Output",
+        "24 V DC"
+      ],
+      [
+        "Current",
+        "2.5 A"
+      ],
+      [
+        "Input",
+        "100–280 V"
+      ],
+      [
+        "Protection",
+        "SCP / OVP"
+      ]
+    ],
+    "photo": "spare-smps.jpg",
+    "photoQuery": "24v power adapter smps product photo white background",
+    "dealerPrice": 440,
+    "stock": 30
+  },
+  {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "spare-stand",
+    "name": "Purifier Stand",
+    "subtitle": "Powder-coated",
+    "category": "spares",
+    "type": "Stand",
+    "price": 899,
+    "mrp": 1299,
+    "rating": 4.2,
+    "reviews": 57,
+    "description": "A floor stand for rented homes where wall drilling is not allowed. Adjustable feet, 20 kg rated.",
+    "highlights": [
+      "No drilling",
+      "Adjustable feet",
+      "20 kg rated",
+      "Powder-coated"
+    ],
+    "specs": [
+      [
+        "Load",
+        "20 kg"
+      ],
+      [
+        "Material",
+        "CR steel"
+      ],
+      [
+        "Finish",
+        "Powder coat"
+      ],
+      [
+        "Height",
+        "72 cm"
+      ]
+    ],
+    "photo": "spare-stand.jpg",
+    "photoQuery": "steel stand for water purifier product photo",
+    "dealerPrice": 670,
+    "stock": 30
+  }
+]

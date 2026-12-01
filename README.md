@@ -1,0 +1,153 @@
+# AquaNest · water care, end to end
+
+A complete Round 1 submission for the Califnco technical assignment: an Android
+e-commerce app for water purifiers (customer + dealer + admin), an admin panel
+that is Vercel-ready, a daily Instagram AI automation, and the full supporting
+stack.
+
+## What is in this folder
+
+```
+Califnco-WaterCare/
+├── mobile/        Expo (React Native) app — customer, dealer and shared flows
+├── server/        Node + Express REST API (node:sqlite, no native deps)
+├── admin/         Next.js 16 admin panel (deployed live on Vercel)
+├── automation/    Daily Instagram AI workflow (n8n JSON + Node cron script)
+├── server/test/   API smoke + end-to-end tests (node:test)
+├── scripts/       Image sourcing / asset generation helpers
+├── docs/          Architecture, Firebase setup, Vercel deploy, submission shot list
+└── automation/artifacts/   Dry-run output (caption + image) for the recording
+```
+
+## Brand and palette
+Own brand **AquaNest**. Warm ivory `#F7F2EA`, ink `#1B1712`, copper `#B96A3D`,
+forest `#24402F`. Fraunces (serif) + Inter (sans). Dark mode is warm charcoal,
+not blue. No blue/navy anywhere in the app.
+
+## Demo accounts
+| Role     | Email                  | Password     |
+|----------|------------------------|--------------|
+| Admin    | admin@aquanest.in      | Admin@123    |
+| Customer | demo@aquanest.in       | Demo@1234    |
+| Dealer   | dealer@aquanest.in     | Dealer@1234  |
+| Pending  | imran@aquahub.in       | Dealer@1234  |
+
+## Run locally
+```bash
+# API
+cd server && npm install && npm start          # http://localhost:4000
+
+# Mobile (Expo)
+cd mobile && npm install && npx expo start      # scan QR with Expo Go
+
+# Admin
+cd admin && npm install && npm run dev          # http://localhost:3000
+```
+
+## Product catalogue
+56 SKUs in `server/src/data/catalog.js` (single source of truth): purifiers,
+dispensers, pumps, filters and spares, each with MRP, retail price, dealer price,
+MOQ, stock, specs, highlights and a real product photo in
+`mobile/assets/products/` (squared to 900×900).
+
+## Features
+- Customer: browse/search/filter, product detail with image zoom, cart with
+  referral code, checkout (Razorpay test mode + COD), order history with live
+  status, service booking, profile, addresses pinned on an OpenStreetMap map,
+  push notifications, dark mode, referral sharing.
+- Dealer: separate login, role `Dealer`, wholesale pricing, MOQ enforcement,
+  bulk orders, order history, dealer application flow.
+- Admin: overview with revenue chart, orders with status transitions, dealer
+  approve/reject/suspend, service desk with technician assignment, customer list,
+  notification log. Every admin action pushes a notification to the customer.
+
+## Free alternatives used
+- Maps: OpenStreetMap tiles + Nominatim (no key).
+- Payments: Razorpay test mode.
+- Email: EmailJS (outbox fallback).
+- SMS: TextBee (outbox fallback).
+
+## AI automation
+See `automation/README.md`. Daily Instagram post with AI caption (Groq/Gemini)
+and AI image (Hugging Face / Pollinations), uploaded to Cloudinary/ImgBB,
+published via Meta Graph API, logged to Google Sheets. Bonus: WhatsApp Status
+via WAHA. Dry run writes `automation/artifacts/last-run.json`.
+
+## Tests
+```bash
+cd server && npm test                      # 26 API tests (needs API on :4000)
+cd server && node --test test/api.test.js  # 14 isolated end-to-end tests only
+cd admin && npm run build                  # Next.js production build
+cd mobile && npm run typecheck             # TypeScript check (larger Node stack)
+cd mobile && npx expo export --platform web # asset/bundle check
+cd automation && npm install && npm run run # automation dry run
+```
+Full results: `TEST-RESULTS.md`.
+
+## Deployment
+- Admin panel: **live at https://aquanest-admin.vercel.app** (public link, no
+  sign-in needed). `NEXT_PUBLIC_API_URL` is set in Vercel to a temporary
+  Cloudflare bridge pointing at the local API on port 4000. The bridge stays up
+  while this machine is on; for a permanent deployment, host `server/` on Render,
+  Railway, Fly.io or a VPS and change that one Vercel environment variable.
+- Mobile: Expo Go for recording; production APK via EAS (`eas build`).
+
+## Daily automation
+A daily automation runs every morning at 9:00 India time. It executes
+`automation/node/run.js`, writes fresh caption/image artifacts, then publishes
+through the connected Instagram Creator account and appends the result to the
+shared Google Sheet. The public image URL for today's creative is served by the
+API route `/ig-assets/<filename>` through the Cloudflare bridge. Gemini is
+connected but its Google Cloud consumer is suspended (HTTP 403
+`CONSUMER_SUSPENDED`), so the current run uses the built-in caption and the
+matching product photo; the artifacts record that honestly.
+
+- Published post: https://www.instagram.com/p/DgXKK7pIC-c/
+- Sheets log: https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit
+
+## Submission verifier
+`node scripts/verify-submission.mjs` checks the API, public bridge, admin URL,
+product images, Instagram/Sheets artifacts, docs and test report, then writes
+`SUBMISSION-FORM-ANSWERS.md` and `SUBMISSION-PACKET.json`. If every required
+check passes and `SUBMISSION_WEBHOOK` is set, it also POSTs the packet to that
+submission URL. It refuses to auto-submit while Firebase sync, APK or recording
+are still pending, so nothing false is claimed.
+
+## Firebase
+The app is built against the REST API so it runs without credentials. To switch
+to Firebase, follow `docs/firebase-setup.md` (Auth, Firestore, FCM, Storage).
+
+## Submission recording
+Shot list in `docs/submission-shot-list.md`.
+
+## Delivery links (Google Drive)
+Everything below is shared as **Anyone with the link can view** (verified).
+
+| Item | Link |
+|------|------|
+| Submission folder | https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl |
+| Full source archive (`AquaNest-source.zip`, inside the folder) | https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl |
+| 56 product images | https://drive.google.com/file/d/1Z4G7iRHx1xEVJ2UJJvoHAzqpOb-YjtDH/view |
+| Image sourcing sheets | https://drive.google.com/file/d/12-scA7B1vTetbybBvisS0Lczt1bAmYKv/view |
+| Live deployment update (`LIVE-UPDATE.md`) | https://drive.google.com/file/d/1FHs_pNi1AKt1fgdea6Ry_bp-agE9lLbQ/view |
+| Instagram live result (`IG-LIVE-RESULT.md`) | https://drive.google.com/file/d/1L98NKwdrBauzFPGf1XC8Tswf1v5FJRAK/view |
+| Instagram log sheet (`AquaNest IG log`) | https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit |
+| Test results (`TEST-RESULTS.md`, inside folder) | https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl |
+
+The source archive excludes `node_modules`, `.next`, `dist`, `.git` and temporary
+database files; the 56 product photos are supplied as a separate ZIP because of
+Drive's per-file size limit for direct upload.
+
+## Status
+- Vercel live deploy: **DONE** — https://aquanest-admin.vercel.app (verified
+  signed in with the seeded admin account and reading live API data).
+- Firebase project: pending (config + service account); migration guide included.
+- Android APK: pending (Android SDK or EAS); Expo web bundle and TS check pass.
+- Instagram live post: **DONE** — https://www.instagram.com/p/DgXKK7pIC-c/
+  (Creator account `44.unknown44`, media ID `18002982804050786`). Daily 9:00 AM
+  India-time automation is active and the Sheets log is public.
+- Gemini AI creatives: connected, but the Google Cloud consumer is suspended
+  (403 `CONSUMER_SUSPENDED`); today's caption is the built-in template and today's
+  image is the matching product photo. The script and schedule switch to Gemini
+  automatically once that quota is restored.
+- Screen recording: to be done by the candidate (see `docs/submission-shot-list.md`).

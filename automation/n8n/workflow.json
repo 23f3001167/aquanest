@@ -1,0 +1,141 @@
+{
+  "name": "AquaNest · Daily Instagram post",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1, "triggerAtHour": 9, "triggerAtMinute": 0 }] } },
+      "id": "cron-trigger",
+      "name": "Every day 09:00 IST",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": { "url": "http://localhost:4000/api/catalog", "options": {} },
+      "id": "get-catalog",
+      "name": "Fetch catalogue",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const products = $json.products.filter(p => p.category === 'purifiers' || p.category === 'dispensers');\nconst seed = new Date().toISOString().slice(0,10).split('-').reduce((a,b)=>a+Number(b),0);\nconst product = products[seed % products.length];\nreturn [{ json: { product } }];"
+      },
+      "id": "pick-product",
+      "name": "Pick today's product",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": { "parameters": [{ "name": "Authorization", "value": "Bearer {{ $env.GROQ_API_KEY }}" }] },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={ \"model\": \"llama-3.3-70b-versatile\", \"messages\": [{ \"role\": \"user\", \"content\": \"Write an Instagram caption for \" + $json.product.name + \" (\" + $json.product.subtitle + \"). 2-4 sentences, one concrete benefit, soft CTA, then 8-12 hashtags.\" }], \"temperature\": 0.7, \"max_tokens\": 280 }"
+      },
+      "id": "groq-caption",
+      "name": "Groq · caption + hashtags",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api-inference.huggingface.co/models/stabilityai/stable-diffusion-xl-base-1.0",
+        "sendHeaders": true,
+        "headerParameters": { "parameters": [{ "name": "Authorization", "value": "Bearer {{ $env.HF_TOKEN }}" }] },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={ \"inputs\": \"Professional product photograph of \" + $('Pick today\\'s product').item.json.product.name + \", \" + $('Pick today\\'s product').item.json.product.subtitle + \", on a clean warm ivory background, soft natural light, realistic, no text, square\" }",
+        "options": { "response": { "response": { "responseFormat": "file" } } }
+      },
+      "id": "hf-image",
+      "name": "Hugging Face · product image",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1120, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.imgbb.com/1/upload",
+        "sendBody": true,
+        "specifyBody": "formData",
+        "bodyParameters": { "parameters": [{ "name": "key", "value": "={{ $env.IMGBB_KEY }}" }, { "name": "image", "value": "={{ $binary.data.data }}" }] }
+      },
+      "id": "imgbb-upload",
+      "name": "ImgBB · upload image",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1340, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v19.0/{{ $env.IG_USER_ID }}/media",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={ \"image_url\": \"{{ $json.data.url }}\", \"caption\": \"{{ $('Groq · caption + hashtags').item.json.choices[0].message.content }}\", \"access_token\": \"{{ $env.IG_ACCESS_TOKEN }}\" }"
+      },
+      "id": "ig-container",
+      "name": "Instagram · create media",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1560, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v19.0/{{ $env.IG_USER_ID }}/media_publish",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={ \"creation_id\": \"{{ $json.id }}\", \"access_token\": \"{{ $env.IG_ACCESS_TOKEN }}\" }"
+      },
+      "id": "ig-publish",
+      "name": "Instagram · publish",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1780, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.GOOGLE_SHEETS_WEBHOOK }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={ \"date\": \"{{ new Date().toISOString() }}\", \"product\": \"{{ $('Pick today\\'s product').item.json.product.name }}\", \"postId\": \"{{ $json.id }}\", \"caption\": \"{{ $('Groq · caption + hashtags').item.json.choices[0].message.content }}\" }"
+      },
+      "id": "sheets-log",
+      "name": "Google Sheets · log row",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [2000, 300]
+    },
+    {
+      "parameters": { "content": "Bonus: post the same creative to WhatsApp Status via WAHA POST /api/sendImage with chatId status@broadcast.", "height": 120, "width": 320 },
+      "id": "note-waha",
+      "name": "WAHA · WhatsApp Status (bonus)",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [1780, 460]
+    }
+  ],
+  "connections": {
+    "Every day 09:00 IST": { "main": [[{ "node": "Fetch catalogue", "type": "main", "index": 0 }]] },
+    "Fetch catalogue": { "main": [[{ "node": "Pick today's product", "type": "main", "index": 0 }]] },
+    "Pick today's product": { "main": [[{ "node": "Groq · caption + hashtags", "type": "main", "index": 0 }]] },
+    "Groq · caption + hashtags": { "main": [[{ "node": "Hugging Face · product image", "type": "main", "index": 0 }]] },
+    "Hugging Face · product image": { "main": [[{ "node": "ImgBB · upload image", "type": "main", "index": 0 }]] },
+    "ImgBB · upload image": { "main": [[{ "node": "Instagram · create media", "type": "main", "index": 0 }]] },
+    "Instagram · create media": { "main": [[{ "node": "Instagram · publish", "type": "main", "index": 0 }]] },
+    "Instagram · publish": { "main": [[{ "node": "Google Sheets · log row", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" },
+  "versionId": "aquanest-v1"
+}

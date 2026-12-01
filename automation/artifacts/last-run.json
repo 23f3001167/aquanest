@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-01T08:47:09.424Z",
+  "product": {
+    "brand": "AquaNest",
+    "currency": "INR",
+    "moq": 2,
+    "warranty": "1 year",
+    "id": "slim-under-sink",
+    "name": "AquaNest Slim Under-Sink",
+    "subtitle": "RO + UV · Under counter",
+    "category": "purifiers",
+    "type": "Under-sink",
+    "capacity": "8 L",
+    "price": 12499,
+    "mrp": 16999,
+    "rating": 4.5,
+    "reviews": 98,
+    "description": "Fits under a standard 24-inch cabinet and frees the wall completely. Comes with a brushed-steel faucet and a leak sensor.",
+    "highlights": [
+      "Under-counter footprint",
+      "Leak sensor",
+      "Steel faucet included",
+      "8 L pressurised tank"
+    ],
+    "specs": [
+      [
+        "Purification",
+        "RO + UV + TDS"
+      ],
+      [
+        "Storage",
+        "8 litres"
+      ],
+      [
+        "Dimensions",
+        "38 × 30 × 42 cm"
+      ],
+      [
+        "Power",
+        "45 W"
+      ]
+    ],
+    "photo": "slim-under-sink.jpg",
+    "photoQuery": "under sink RO water purifier product photo",
+    "dealerPrice": 9250,
+    "stock": 30
+  },
+  "caption": "Keep your kitchen counter completely clutter-free with the new AquaNest Slim Under-Sink. It sits neatly inside your cabinet while ensuring your water tastes fresh and sweet every single day. You get a stylish steel faucet and an 8L pressurised tank, all for just ₹12,499. Drop us a DM if you would like to get one installed! 💧\n\n#AquaNest #WaterPurifier #UnderSinkPurifier #KitchenEssentials #CleanDrinkingWater #IndianKitchen #ROPurifier #HomeUpgrade #HealthyLiving #KitchenDesign",
+  "captionProvider": "gemini",
+  "image": {
+    "path": "C:\\Users\\hp\\OneDrive\\Desktop\\Califnco-WaterCare\\automation\\artifacts\\image-slim-under-sink.jpg",
+    "provider": "product-photo-fallback",
+    "upload": {
+      "url": "file://C:\\Users\\hp\\OneDrive\\Desktop\\Califnco-WaterCare\\automation\\artifacts\\image-slim-under-sink.jpg",
+      "provider": "local"
+    }
+  },
+  "instagram": {
+    "id": "18002982804050786",
+    "permalink": "https://www.instagram.com/p/DgXKK7pIC-c/",
+    "dryRun": false,
+    "verified": true,
+    "timestamp": "2026-11-30T10:10:51Z"
+  },
+  "sheet": {
+    "updatedRange": "Sheet1!A1:H2",
+    "dryRun": false,
+    "status": "PUBLISHED + LOGGED",
+    "spreadsheetId": "1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM",
+    "tab": "Sheet1"
+  },
+  "whatsapp": {
+    "dryRun": true
+  }
+}

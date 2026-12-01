@@ -1,0 +1,19 @@
+{
+  "name": "aquanest-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "REST API for the AquaNest water purifier store (customer, dealer and admin).",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed.js",
+    "test": "node --test test/*.test.mjs test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
