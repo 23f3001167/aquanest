@@ -126,13 +126,14 @@ Everything below is shared as **Anyone with the link can view** (verified).
 | Item | Link |
 |------|------|
 | Submission folder | https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl |
-| Full source archive (`AquaNest-source.zip`, inside the folder) | https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl |
+| Full source archive (`AquaNest-source.zip`, 5.3 MB) | https://drive.google.com/file/d/1Iys2msy4Fh0iIxmm863ZWw8p_fw5ZmxV/view |
 | 56 product images | https://drive.google.com/file/d/1Z4G7iRHx1xEVJ2UJJvoHAzqpOb-YjtDH/view |
 | Image sourcing sheets | https://drive.google.com/file/d/12-scA7B1vTetbybBvisS0Lczt1bAmYKv/view |
-| Live deployment update (`LIVE-UPDATE.md`) | https://drive.google.com/file/d/1FHs_pNi1AKt1fgdea6Ry_bp-agE9lLbQ/view |
+| Live deployment update (`LIVE-UPDATE.md`) | https://docs.google.com/document/d/1Qe1LOnFqtbq5oqMy7ohttPzxjDjBOVy3/edit |
 | Instagram live result (`IG-LIVE-RESULT.md`) | https://drive.google.com/file/d/1L98NKwdrBauzFPGf1XC8Tswf1v5FJRAK/view |
 | Instagram log sheet (`AquaNest IG log`) | https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit |
 | Android APK (`AquaNest-v1.0.0.apk`, 106 MB) | https://drive.google.com/file/d/14kD4j5aX7o6QUsCaKQLfnpI_iIAzQCmG/view |
+| Screen recording (`Califnco-demo-recording.mp4`) | https://drive.google.com/file/d/1bF5JDDT7RivU67l5RxB2FluFpB4NOeWI/view |
 | Test results (`TEST-RESULTS.md`, inside folder) | https://drive.google.com/drive/folders/16I6ls3PFQ3RroszD_ggkLrT5zO5G_2Zl |
 
 The source archive excludes `node_modules`, `.next`, `dist`, `.git` and temporary
@@ -151,4 +152,4 @@ Drive's per-file size limit for direct upload.
 - AI captions: Gemini (`gemini-3.6-flash`) generates the daily caption with Groq as
   fallback; verified with a live 200 response and a stored caption preview. The
   published creative is the matching catalogue product photo.
-- Screen recording: to be done by the candidate (see `docs/submission-shot-list.md`).
+- Screen recording: **DONE** — `Califnco-demo-recording.mp4` in the Drive folder.
