@@ -10,28 +10,22 @@
   the seeded orders, dealers, service queue and revenue chart reading live data.
 - The link is public; no Vercel sign-in is needed to view it.
 
-## API bridge used for the live demo
+## API hosting used for the live demo
 
 `NEXT_PUBLIC_API_URL` is set on the Vercel project to:
 
 ```
-https://stories-volvo-coordination-displayed.trycloudflare.com
+https://aquanest-api-pqer.onrender.com
 ```
 
-That is a temporary Cloudflare quick tunnel to the local API at
-`http://localhost:4000`. It works while this Windows machine is awake and the
-tunnel process is running. Health check:
-`GET /api/health` → `{"ok":true,"products":56}`.
+That is a permanent Render web service (blueprint in `render.yaml`: root
+`server/`, `npm install` / `npm start`, Node 22, 1 GB disk at `/var/data` for
+the SQLite database). It does not depend on any local machine or tunnel.
+Health check: `GET /api/health` → `{"ok":true,"products":56}`.
 
-### Making it permanent
+### Pointing the panel at another API host
 
-Deploy the API to a Node 22+ host (Render, Railway, Fly.io or a VPS):
-
-```bash
-cd server && npm install && npm start
-```
-
-Then replace the Vercel environment variable:
+If the API moves again, replace the Vercel environment variable:
 
 ```bash
 cd admin
@@ -60,4 +54,4 @@ npx vercel --prod --yes
 - [x] Admin login works with the seeded admin account
 - [x] Orders placed through the API appear in the admin console
 - [x] Vercel URL is public and shared with "Anyone with the link can view"
-- [ ] API moved from the temporary tunnel to a permanent host (optional for submission)
+- [x] API moved off the temporary tunnel to a permanent host (Render, `render.yaml`)

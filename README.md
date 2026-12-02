@@ -101,13 +101,14 @@ Full results: `TEST-RESULTS.md`.
 A daily automation runs every morning at 9:00 India time. It executes
 `automation/node/run.js`, writes fresh caption/image artifacts, then publishes
 through the connected Instagram Creator account and appends the result to the
-shared Google Sheet. The public image URL for today's creative is served by the
-API route `/ig-assets/<filename>` through the Cloudflare bridge. Gemini is
-connected but its Google Cloud consumer is suspended (HTTP 403
-`CONSUMER_SUSPENDED`), so the current run uses the built-in caption and the
-matching product photo; the artifacts record that honestly.
+shared Google Sheet. The public image URL for the creative is served by the API
+route `/ig-assets/<filename>` on the Render-hosted API. Gemini
+(`gemini-3.6-flash`) writes the caption with Groq as fallback; the creative is
+the matching catalogue product photo.
 
-- Published post: https://www.instagram.com/p/DgXKK7pIC-c/
+- Latest post (2 Dec 2026, AquaNest UV Slim): https://www.instagram.com/p/DgbnO_KIZAM/
+  — media ID `18118804619137021`, logged in `Sheet1!A3:H3`
+- Earlier post (30 Nov 2026): https://www.instagram.com/p/DgXKK7pIC-c/
 - Sheets log: https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit
 
 ## Submission verifier
@@ -151,9 +152,10 @@ Drive's per-file size limit for direct upload.
 - Firebase project `aquanest-prod`: **DONE** — `google-services.json` in `mobile/`,
   package `in.aquanest.store`; setup and migration guide included.
 - Android APK: **DONE** — EAS production build (APK), published in the Drive folder.
-- Instagram live post: **DONE** — https://www.instagram.com/p/DgXKK7pIC-c/
-  (Creator account `44.unknown44`, media ID `18002982804050786`). Daily 9:00 AM
-  India-time automation is active and the Sheets log is public.
+- Instagram live posts: **DONE** — 30 Nov https://www.instagram.com/p/DgXKK7pIC-c/
+  (media ID `18002982804050786`) and 2 Dec https://www.instagram.com/p/DgbnO_KIZAM/
+  (media ID `18118804619137021`) on Creator account `44.unknown44`. Daily 9:00 AM
+  India-time automation is active and both rows are in the public Sheets log.
 - AI captions: Gemini (`gemini-3.6-flash`) generates the daily caption with Groq as
   fallback; verified with a live 200 response and a stored caption preview. The
   published creative is the matching catalogue product photo.

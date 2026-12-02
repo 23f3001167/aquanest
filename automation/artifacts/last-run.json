@@ -1,75 +1,75 @@
 {
-  "date": "2026-12-01T08:47:09.424Z",
+  "date": "2026-12-02T03:41:46.000Z",
   "product": {
     "brand": "AquaNest",
     "currency": "INR",
     "moq": 2,
     "warranty": "1 year",
-    "id": "slim-under-sink",
-    "name": "AquaNest Slim Under-Sink",
-    "subtitle": "RO + UV · Under counter",
+    "id": "uv-slim",
+    "name": "AquaNest UV Slim",
+    "subtitle": "UV + UF - 5 L",
     "category": "purifiers",
-    "type": "Under-sink",
-    "capacity": "8 L",
-    "price": 12499,
-    "mrp": 16999,
-    "rating": 4.5,
-    "reviews": 98,
-    "description": "Fits under a standard 24-inch cabinet and frees the wall completely. Comes with a brushed-steel faucet and a leak sensor.",
+    "type": "Wall-mounted",
+    "capacity": "5 L",
+    "price": 5999,
+    "mrp": 8499,
+    "rating": 4.3,
+    "reviews": 260,
+    "description": "For municipal water that is already low on TDS. No storage pump, no waste water - just UV and UF in a compact 5-litre body.",
     "highlights": [
-      "Under-counter footprint",
-      "Leak sensor",
-      "Steel faucet included",
-      "8 L pressurised tank"
+      "Zero water wastage",
+      "No pump, silent",
+      "5 L tank",
+      "Ideal for TDS below 300"
     ],
     "specs": [
       [
         "Purification",
-        "RO + UV + TDS"
+        "UV + UF"
       ],
       [
         "Storage",
-        "8 litres"
+        "5 litres"
       ],
       [
-        "Dimensions",
-        "38 × 30 × 42 cm"
+        "Flow rate",
+        "10 L/hour"
       ],
       [
         "Power",
-        "45 W"
+        "25 W"
       ]
     ],
-    "photo": "slim-under-sink.jpg",
-    "photoQuery": "under sink RO water purifier product photo",
-    "dealerPrice": 9250,
+    "photo": "uv-slim.jpg",
+    "photoQuery": "UV water purifier slim white product photo",
+    "dealerPrice": 4440,
     "stock": 30
   },
-  "caption": "Keep your kitchen counter completely clutter-free with the new AquaNest Slim Under-Sink. It sits neatly inside your cabinet while ensuring your water tastes fresh and sweet every single day. You get a stylish steel faucet and an 8L pressurised tank, all for just ₹12,499. Drop us a DM if you would like to get one installed! 💧\n\n#AquaNest #WaterPurifier #UnderSinkPurifier #KitchenEssentials #CleanDrinkingWater #IndianKitchen #ROPurifier #HomeUpgrade #HealthyLiving #KitchenDesign",
+  "caption": "If your home gets tap water with a TDS level below 300, you don't need a noisy purifier that wastes gallons of water. The wall-mounted AquaNest UV Slim works completely silently to give you clean drinking water with zero water wastage. ðŸ’§ You get a compact 5-liter tank for your kitchen at just â‚¹5,999. Drop us a message to see if this is the right fit for your home!\n\n#AquaNest #WaterPurifier #CleanDrinkingWater #KitchenAppliances #IndianHomes #HealthyLiving #ZeroWaterWastage #PureWater #HomeEssentials #HealthyLifestyle",
   "captionProvider": "gemini",
   "image": {
-    "path": "C:\\Users\\hp\\OneDrive\\Desktop\\Califnco-WaterCare\\automation\\artifacts\\image-slim-under-sink.jpg",
+    "path": "C:\\Users\\hp\\OneDrive\\Desktop\\Califnco-WaterCare\\automation\\artifacts\\image-uv-slim.jpg",
     "provider": "product-photo-fallback",
     "upload": {
-      "url": "file://C:\\Users\\hp\\OneDrive\\Desktop\\Califnco-WaterCare\\automation\\artifacts\\image-slim-under-sink.jpg",
-      "provider": "local"
+      "url": "https://d.uguu.se/wEQdqhHUHMZq.jpg",
+      "provider": "uguu",
+      "verifiedContentType": "image/jpeg",
+      "verifiedStatus": 200
     }
   },
   "instagram": {
-    "id": "18002982804050786",
-    "permalink": "https://www.instagram.com/p/DgXKK7pIC-c/",
+    "id": "18118804619137021",
+    "creationId": "18089346320518934",
+    "permalink": "https://www.instagram.com/p/DgbnO_KIZAM/",
+    "timestamp": "2026-12-02T03:41:46+0000",
     "dryRun": false,
-    "verified": true,
-    "timestamp": "2026-11-30T10:10:51Z"
+    "verified": true
   },
   "sheet": {
-    "updatedRange": "Sheet1!A1:H2",
-    "dryRun": false,
-    "status": "PUBLISHED + LOGGED",
     "spreadsheetId": "1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM",
-    "tab": "Sheet1"
-  },
-  "whatsapp": {
-    "dryRun": true
+    "tab": "Sheet1",
+    "dryRun": false,
+    "status": "APPENDED",
+    "updatedRange": "Sheet1!A3:H3"
   }
 }

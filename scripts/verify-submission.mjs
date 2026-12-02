@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const apiUrl = process.env.API_URL || 'http://localhost:4000';
-const publicApiUrl = process.env.PUBLIC_API_URL || 'https://stories-volvo-coordination-displayed.trycloudflare.com';
+const publicApiUrl = process.env.PUBLIC_API_URL || 'https://aquanest-api-pqer.onrender.com';
 const adminUrl = process.env.ADMIN_URL || 'https://aquanest-admin.vercel.app';
 
 const links = {
@@ -23,7 +23,7 @@ const links = {
   imageSheets: 'https://drive.google.com/file/d/12-scA7B1vTetbybBvisS0Lczt1bAmYKv/view',
   liveUpdate: 'https://drive.google.com/file/d/1Qe1LOnFqtbq5oqMy7ohttPzxjDjBOVy3/view',
   instagramResult: 'https://drive.google.com/file/d/1L98NKwdrBauzFPGf1XC8Tswf1v5FJRAK/view',
-  instagramPost: 'https://www.instagram.com/p/DgXKK7pIC-c/',
+  instagramPost: 'https://www.instagram.com/p/DgbnO_KIZAM/',
   sheetsLog: 'https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit',
   adminPanel: adminUrl,
 };
@@ -38,7 +38,9 @@ async function get(url, expectJson = false) {
 }
 
 function readJson(relativePath) {
-  return JSON.parse(fs.readFileSync(path.join(root, relativePath), 'utf8'));
+  // Strip a UTF-8 BOM: PowerShell rewrites of the artifacts add one and JSON.parse rejects it.
+  const text = fs.readFileSync(path.join(root, relativePath), 'utf8').replace(/^\uFEFF/, '');
+  return JSON.parse(text);
 }
 
 function countImages() {

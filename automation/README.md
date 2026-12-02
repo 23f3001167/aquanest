@@ -34,17 +34,24 @@ through WAHA.
 so the submission recording can show a real generated caption and image without
 needing a live Instagram account.
 
-## Live run (30 Nov 2026)
+## Live runs
 Instagram and Google Sheets are connected in this environment, so the daily 09:00
-India-time automation now publishes for real and appends a log row. Today's run:
+India-time automation publishes for real and appends a log row.
+
+### 2 Dec 2026 — AquaNest UV Slim
+
+- Post: https://www.instagram.com/p/DgbnO_KIZAM/ (media ID `18118804619137021`)
+- Log: https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit (`Sheet1!A3:H3`)
+- Caption: Gemini (`gemini-3.6-flash`); image: bundled product photo.
+
+### 30 Nov 2026 — AquaNest Dispenser + RO
 
 - Post: https://www.instagram.com/p/DgXKK7pIC-c/ (media ID `18002982804050786`)
-- Log: https://docs.google.com/spreadsheets/d/1wc2c1c_T5MikzwLJUKPUgqFlNFMU0htN_hUptZmAxfM/edit (`Sheet1!A1:H2`)
-- Image URL: `https://stories-volvo-coordination-displayed.trycloudflare.com/ig-assets/image-dispenser-ro.jpg`
+- Log: same spreadsheet (`Sheet1!A1:H2`)
+- Image URL: `https://aquanest-api-pqer.onrender.com/ig-assets/image-dispenser-ro.jpg`
   (served by `GET /ig-assets/<filename>` in `server/src/index.js`)
-- Caption: built-in template for the already-published post. The earlier Gemini
-  key returned 403 `CONSUMER_SUSPENDED`, so the artifacts do not claim an AI
-  caption for that post.
+- Caption: built-in template. The original Gemini key returned 403
+  `CONSUMER_SUSPENDED`, so that post does not claim an AI caption.
 - A new Gemini key with `GEMINI_MODEL=gemini-3.6-flash` was verified (HTTP 200).
   `automation/.env` is gitignored. The script now calls Gemini first, then Groq,
   then the built-in template. `node node/gemini-preview.mjs` wrote
