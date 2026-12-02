@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: aquanest-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: aquanest-data
+      mountPath: /var/data
+      sizeGB: 1
